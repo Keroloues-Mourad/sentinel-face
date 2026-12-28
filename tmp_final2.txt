@@ -1,0 +1,38 @@
+=== around average table ===
+441: ('P', 'Heading 2', 'Overall Performance Comparison')
+442: ('P', 'H2_First', 'The following provides an overview of the performance of the three authentication cases by calculating the ave')
+443: ('P', 'Table Caption', 'Table XVI. Average recognition performance across the three evaluated datasets (mean of the per-dataset values')
+444: ('T', '4x3', 'Scenario | Average AUC | Average EER (%)')
+445: ('P', 'H2_First', 'The Protected Own-Token scenario attained the highest AUC and the lowest EER across the three scenarios analys')
+446: ('P', 'Heading 2', 'Receiver Operating Characteristic (ROC) Curve and Error Rates Analysis')
+---
+443: ('P', 'Table Caption', 'Table XVI. Average recognition performance across the three evaluated datasets (mean of the per-dataset values')
+444: ('T', '4x3', 'Scenario | Average AUC | Average EER (%)')
+445: ('P', 'H2_First', 'The Protected Own-Token scenario attained the highest AUC and the lowest EER across the three scenarios analys')
+446: ('P', 'Heading 2', 'Receiver Operating Characteristic (ROC) Curve and Error Rates Analysis')
+447: ('P', 'PARA_Indent', 'The Receiver Operating Characteristic (ROC) curve is utilized for assessing the capability of an authenticatio')
+448: ('P', 'PARA_Indent', 'The Area under the curve (AUC) is the summary representation of the discrimination power of an authentication ')
+---
+=== end of figure block ===
+743: ('P', 'Normal', '')
+744: ('P', 'Normal', 'PCA plots the 12 identities in their initial and transformed state in the form of projected coordinates. The c')
+745: ('P', 'Fig Caption', 'Fig. 44. Decision thresholds and operating characteristics.')
+746: ('P', 'Normal', '')
+747: ('P', 'Normal', 'The FAR and FRR values are analyzed for decision thresholds, and the EER is shown at 0.000% for threshold 0.28')
+---
+747: ('P', 'Normal', 'The FAR and FRR values are analyzed for decision thresholds, and the EER is shown at 0.000% for threshold 0.28')
+748: ('P', 'Normal', '[IMG] ')
+749: ('P', 'Fig Caption', 'Fig. 45. NIST SP 800-22 pass-rate heat map for the four randomness sources (S1–S4) across the fifteen tests.')
+750: ('P', 'Heading 1', 'CONCLUSION AND FUTURE WORK')
+751: ('P', 'PARA_Indent', 'This study proposed a secure face authentication framework using cancellable biometric templates for the purpo')
+---
+748: ('P', 'Normal', '[IMG] ')
+749: ('P', 'Fig Caption', 'Fig. 45. NIST SP 800-22 pass-rate heat map for the four randomness sources (S1–S4) across the fifteen tests.')
+750: ('P', 'Heading 1', 'CONCLUSION AND FUTURE WORK')
+751: ('P', 'PARA_Indent', 'This study proposed a secure face authentication framework using cancellable biometric templates for the purpo')
+752: ('P', 'PARA_Indent', 'From the evaluation, the framework showed excellent performance under the protected scenario, with EER values ')
+---
+=== organization para ===
+In Section IV, all the details of the experiment are given, for example, the datasets (LFW, Celebrity, and PINs), the evaluation criteria including the FAR, FRR, EER, and ROC-AUC. Section V discusses the results and the discussion of the system's behavior under the unprotected, protected stolen-token, and the protected own-token scenarios. Section V also reports the ablation study, the evaluation of the pseudorandom number generator, the statistical randomness validation of the cryptographic sources with the NIST SP 800-22 battery, and the security analyses covering face reconstruction, template revocation, and unlinkability.
+=== index terms ===
+INDEX TERMS Cancellable biometric, safe vault, key dependent projection, HKDF-SHA256, AES-256-CTR, AES-256-GCM, ML-KEM-768, key encapsulation, orthogonal matrices (QR decomposition), salt generation, template generation, ArcFace-R50, SCRFD, L2 normalization, NIST SP 800-22.

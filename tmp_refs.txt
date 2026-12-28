@@ -1,0 +1,19 @@
+[10] Fig.1 :: Traditional authentication mechanisms primarily rely on passwords and Personal Identification Numbers (PINs) to verify users' identities. However, these mechanisms are vu
+[41] Fig. 3 :: The enrollment stage is the initial phase of the proposed Sentinel Face framework. Its primary objective is to transform a user's facial image into a protected, cancelabl
+[463] Fig. 45 :: All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test falling outside the NIST acceptance 
+[531] Fig. 4 :: As visualized in Fig. 4, we can gain more awareness about the behavior of facial embeddings from a geometric perspective before and after performing an orthogonal transfo
+[554] Figs. 5 :: The additional insights into the performance of the Sentinel Face framework during verification are presented in Figs. 5 and 6, and the experimental results demonstrate i
+[702] Figure 11 :: Figure 11 shows box plots that indicate authentic scores are around 0.41 while impostor scores are close to zero. In contrast, violin plots display authentic and impostor
+[703] Figure 12 :: In the histogram in Figure 12, we see that the authentic scores are much different from impostor scores, with a big gap. This means the authentic and impostor scores have
+=== table text refs (non-caption) ===
+[31] Table 1 :: A list of the main abbreviations used in this paper is provided in Table 1.
+[407] Table XV :: Table XV summarizes the main recognition results obtained from the three datasets.
+[428] Table XV :: Average recognition performance across the three evaluated datasets (mean of the per-dataset values in Table XV).
+[433] Table XV :: The ROC analysis results provide additional insight into the system performance based on the numerical values obtained from Table XV.
+[446] Table XVI :: Table XVI presents the resulting EER values for the three datasets.
+[454] Table XVII :: Table XVII compares the AUC and EER values obtained using both configurations.
+[468] Table XIX :: Table XIX summarizes the average values of SSIM for the raw embedding leakage scenario and the protected per-user-key scenario.
+[476] Table XX :: Table XX presents the results of the revocation experiment.
+[481] Table XXI :: Table XXI presents the roles of each of the cryptographic solutions used.
+[496] Table XXIII :: Table XXIII provides a qualitative comparison between the proposed framework and selected related approaches.
+[610] Table XXIV :: In Table XXIV, the AUC, EER, and FRR are compared over the three evaluation contexts. AUC does not change much, showing stable overall performance in terms of ranking sco

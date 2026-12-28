@@ -1,0 +1,58 @@
+paras 776 tables 25 shapes 59
+T0: Table I. List of abbreviations.
+T1: Table II. Comparison of Existing Cancellable Biometric Template Protection Appro
+T2: TABLE III. COMPARISON OF THREE DATASETS
+T3: TABLE IV. NOMINAL 70:30 IMAGE-LEVEL PARTITION
+T4: TABLE V. ILLUSTRATIVE GENUINE-PAIR CALCULATION
+T5: TABLE VI. RECOMMENDED VERIFICATION METRICS
+T6: TABLE VII. DEMOGRAPHIC AND PAIR REPORTING STATUS
+T7: TABLE VIII. LFW SPECIFICATIONS
+T8: TABLE IX. LFW PAIR-RELATIONSHIP EXAMPLES
+T9: TABLE X. PINS FACE RECOGNITION SPECIFICATIONS
+T10: TABLE XI. ILLUSTRATIVE PINS VERIFICATION PAIRS
+T11: TABLE XII. CELEBRITY DATASET SPECIFICATIONS
+T12: TABLE XIII. ILLUSTRATIVE CELEBRITY PAIR EXAMPLES
+T13: TABLE XIV. EXPERIMENTAL REPORTING CHECKLIST
+T14: Table XV. Recognition Performance under Different Protection Scenarios
+T15: (none)
+T16: Table XVII. Ablation Results for Projection Dimension and Projection Type
+T17: Table XVIII. Comparison of AES-CTR and PCG64
+T18: Table XIX. NIST SP 800-22 pass rates for the four randomness sources (40 sequenc
+T19: Table XX. Face Reconstruction Attack Results Using SSIM
+T20: Table XXI. Template Revocation and Vault Evaluation
+T21: Table XXII. Cryptographic Components of the Proposed Secure Vault
+T22: Table XXIII. Linkage Evaluation Status
+T23: Table XXIV. Qualitative Comparison with Existing Biometric Template Protection M
+T24: TABLE XXV. Biometric verification performance under the protected own-token scen
+=== caption sequence ===
+I,II,III,IV,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIV,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII,XXIII,XXIV,XXV
+=== figure caption sequence ===
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+missing: []
+LEFT 'casia': []
+LEFT 'webface': []
+LEFT '7.318': []
+LEFT 'four datasets': []
+LEFT 'four benchmark': []
+LEFT 'four facial': []
+LEFT 'four different': []
+LEFT '  dataset': []
+LEFT 'Table 10': []
+LEFT 'Table XXVI': []
+XML casia/webface: []
+=== NIST block ===
+[455] (Table Caption) Table XVIII. Comparison of AES-CTR and PCG64
+[456] (Table Caption) 
+[457] (H2_First) The results show that there is almost no difference between generators in terms of recognition ability in most of the cases. With the exceptions of Celebrity dataset scenarios which showed different values of EER – AES-CTR demonst
+[458] (H2_First) Even though recognition parameters are almost equal from the security perspective the generators differ significantly. This study uses AES-256-CTR as secure solution unlike PCG64 which is merely non-secure one.
+[459] (Heading 2) Statistical Randomness Evaluation Using NIST SP 800-22
+[460] (PARA_Indent) The security of the proposed cancellable templates depends on the unpredictability of the cryptographic material used to derive the projection matrices and the per-template salts. A biased or structured random stream would reduce 
+[461] (PARA_Indent) For each source, 40 independent sequences of 1,000,000 bits were generated, giving 40,000,000 bits per source. All fifteen tests of the suite were applied at a significance level of α = 0.01. A sequence passes a test when its p-va
+[462] (Table Caption) Table XIX. NIST SP 800-22 pass rates for the four randomness sources (40 sequences × 1,000,000 bits per source, α = 0.01).
+[463] (PARA_Indent) Table XIX reports the per-test pass rates for the four sources. All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test falling outside the NIST accepta
+[464] (PARA_Indent) The results confirm that the AES-256-CTR keystream, the HKDF-SHA256 derived seeds, and the operating-system salts behave as random streams under the battery. This supports the assumption that the projection matrices are drawn from
+[465] (Heading 2) Evaluating a Reconstruction Attack Using a Template
+=== NIST table head/tail ===
+Test | S1 (%) | S2 (%) | S3 (%) | S4 (%)
+Frequency (Monobit) | 100.0 | 100.0 | 100.0 | 97.5
+Overall result | 15/15 PASS | 15/15 PASS | 15/15 PASS | 15/15 PASS

@@ -1,0 +1,216 @@
+word/media/image20.png 1969x975
+   inl=1200 good=1200 nb_imgs\c65_111_png_118.png 1969x975
+   inl=1200 good=1200 nb_imgs\c42_1_png_000.png 1969x975
+   inl=1200 good=1200 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_01_distributions.png 1969x975
+word/media/image21.png 1969x1083
+   inl=1171 good=1171 nb_imgs\c65_117_png_120.png 1969x1083
+   inl=1171 good=1171 nb_imgs\c42_3_png_002.png 1969x1083
+   inl=1171 good=1171 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_03_roc_family.png 1969x1083
+word/media/image22.png 1366x377
+   inl= 161 good= 209 nb_imgs\c65_132_png_125.png 1969x539
+   inl= 161 good= 209 nb_imgs\c42_8_png_007.png 1969x539
+   inl= 161 good= 209 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_08_box_violin.png 1969x539
+word/media/image23.png 1366x425
+   inl= 253 good= 309 nb_imgs\c65_126_png_123.png 1605x501
+   inl= 253 good= 309 nb_imgs\c42_6_png_005.png 1605x501
+   inl= 253 good= 309 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_06_confusion.png 1605x501
+word/media/image24.png 1117x684
+   inl= 434 good= 641 nb_imgs\c65_144_png_129.png 1968x1199
+   inl= 434 good= 641 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_12_embedding_space.png 1968x1199
+   inl= 432 good= 636 nb_imgs\c42_12_png_011.png 1968x1199
+word/media/image25.png 939x465
+   inl=   9 good=  14 nb_imgs\c65_162_png_135.png 1870x990
+   inl=   9 good=  14 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\lfw_cancellable.png 1870x990
+   inl=   8 good=  17 nb_imgs\c65_24_png_089.png 1969x1083
+word/media/image26.png 941x232
+   inl=  21 good=  52 nb_imgs\c65_132_png_125.png 1969x539
+   inl=  21 good=  52 nb_imgs\c42_8_png_007.png 1969x539
+   inl=  21 good=  52 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_08_box_violin.png 1969x539
+word/media/image27.png 1360x439
+   inl= 181 good= 239 nb_imgs\c65_120_png_121.png 1639x539
+   inl= 181 good= 239 nb_imgs\c42_4_png_003.png 1639x539
+   inl= 181 good= 239 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_04_gar_far.png 1639x539
+word/media/image28.png 1366x333
+   inl= 270 good= 382 nb_imgs\c65_135_png_126.png 1925x469
+   inl= 270 good= 382 nb_imgs\c42_9_png_008.png 1925x469
+   inl= 270 good= 382 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_09_metric_bars.png 1925x469
+word/media/image29.png 1245x677
+   inl= 482 good= 633 nb_imgs\c65_117_png_120.png 1969x1083
+   inl= 482 good= 633 nb_imgs\c42_3_png_002.png 1969x1083
+   inl= 482 good= 633 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_03_roc_family.png 1969x1083
+word/media/image3.png 1087x544
+   inl=  14 good=  18 nb_imgs\c65_129_png_124.png 1968x1083
+   inl=  14 good=  18 nb_imgs\c42_7_png_006.png 1968x1083
+   inl=  14 good=  18 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_07_correlation.png 1968x1083
+word/media/image30.png 1364x332
+   inl=  18 good=  35 nb_imgs\c42_81_png_052.png 1969x561
+   inl=  15 good=  68 nb_imgs\c65_90_png_111.png 1986x544
+   inl=  15 good=  68 nb_imgs\c42_31_png_023.png 1986x544
+word/media/image31.png 1366x672
+   inl= 453 good= 572 nb_imgs\c65_123_png_122.png 1969x975
+   inl= 453 good= 572 nb_imgs\c42_5_png_004.png 1969x975
+   inl= 453 good= 572 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_05_threshold_analysis.png 1969x975
+word/media/image32.png 1365x369
+   inl= 122 good= 189 nb_imgs\c65_81_png_108.png 1969x539
+   inl= 122 good= 189 nb_imgs\c42_28_png_020.png 1969x539
+   inl= 122 good= 189 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_08_box_violin.png 1969x539
+word/media/image33.png 1247x685
+   inl= 527 good= 652 nb_imgs\c65_78_png_107.png 1969x1083
+   inl= 527 good= 652 nb_imgs\c42_27_png_019.png 1969x1083
+   inl= 527 good= 652 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_07_correlation.png 1969x1083
+word/media/image34.png 1366x421
+   inl= 362 good= 416 nb_imgs\c65_75_png_106.png 1605x501
+   inl= 362 good= 416 nb_imgs\c42_26_png_018.png 1605x501
+   inl= 362 good= 416 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_06_confusion.png 1605x501
+word/media/image35.png 1125x683
+   inl= 395 good= 613 nb_imgs\c42_32_png_024.png 1968x1199
+   inl= 394 good= 616 nb_imgs\c65_93_png_112.png 1968x1199
+   inl= 394 good= 616 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_12_embedding_space.png 1968x1199
+word/media/image36.png 1365x442
+   inl= 190 good= 274 nb_imgs\c65_69_png_104.png 1639x539
+   inl= 190 good= 274 nb_imgs\c42_24_png_016.png 1639x539
+   inl= 190 good= 274 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_04_gar_far.png 1639x539
+word/media/image37.png 936x685
+   inl= 338 good= 353 nb_imgs\c65_87_png_110.png 2075x1514
+   inl= 338 good= 353 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_10_encrypted_template.png 2075x1514
+   inl=  75 good=  92 nb_imgs\c42_30_png_022.png 2075x1514
+word/media/image38.png 1366x327
+   inl= 305 good= 384 nb_imgs\c65_84_png_109.png 1925x469
+   inl= 305 good= 384 nb_imgs\c42_29_png_021.png 1925x469
+   inl= 305 good= 384 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_09_metric_bars.png 1925x469
+word/media/image39.png 1366x368
+   inl= 493 good= 547 nb_imgs\c65_96_png_113.png 1969x539
+   inl= 493 good= 547 nb_imgs\c42_33_png_025.png 1969x539
+   inl= 493 good= 547 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_13_per_identity.png 1969x539
+word/media/image4.png 1275x682
+   inl=   8 good=  14 nb_imgs\c65_57_png_100.png 1870x990
+   inl=   8 good=  14 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\celebrity_cancellable.png 1870x990
+   inl=   6 good=  21 nb_imgs\c65_129_png_124.png 1968x1083
+word/media/image40.png 1245x685
+   inl= 456 good= 624 nb_imgs\c65_66_png_103.png 1969x1083
+   inl= 456 good= 624 nb_imgs\c42_23_png_015.png 1969x1083
+   inl= 456 good= 624 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_03_roc_family.png 1969x1083
+word/media/image41.png 1366x361
+   inl=  32 good=  59 nb_imgs\c65_189_png_144.png 1925x469
+   inl=  32 good=  59 nb_imgs\c42_49_png_034.png 1925x469
+   inl=  32 good=  59 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_09_metric_bars.png 1925x469
+word/media/image42.png 1361x671
+   inl= 470 good= 663 nb_imgs\c65_72_png_105.png 1969x975
+   inl= 470 good= 663 nb_imgs\c42_25_png_017.png 1969x975
+   inl= 470 good= 663 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_05_threshold_analysis.png 1969x975
+word/media/image43.png 1363x370
+   inl= 126 good= 202 nb_imgs\c65_186_png_143.png 1969x539
+   inl= 126 good= 202 nb_imgs\c42_48_png_033.png 1969x539
+   inl= 126 good= 202 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_08_box_violin.png 1969x539
+word/media/image44.png 1243x685
+   inl= 576 good= 719 nb_imgs\c65_183_png_142.png 1967x1083
+   inl= 576 good= 719 nb_imgs\c42_47_png_032.png 1967x1083
+   inl= 576 good= 719 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_07_correlation.png 1967x1083
+word/media/image45.png 1125x687
+   inl= 446 good= 633 nb_imgs\c65_198_png_147.png 1968x1199
+   inl= 446 good= 633 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_12_embedding_space.png 1968x1199
+   inl= 442 good= 635 nb_imgs\c42_52_png_037.png 1968x1199
+word/media/image46.png 1364x328
+   inl= 180 good= 301 nb_imgs\c65_189_png_144.png 1925x469
+   inl= 180 good= 301 nb_imgs\c42_49_png_034.png 1925x469
+   inl= 180 good= 301 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_09_metric_bars.png 1925x469
+word/media/image47.png 944x679
+   inl= 271 good= 293 nb_imgs\c65_192_png_145.png 2079x1514
+   inl= 271 good= 293 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_10_encrypted_template.png 2079x1514
+   inl=  62 good=  86 nb_imgs\c42_50_png_035.png 2079x1514
+word/media/image48.png 1366x424
+   inl= 272 good= 336 nb_imgs\c65_180_png_141.png 1605x501
+   inl= 272 good= 336 nb_imgs\c42_46_png_031.png 1605x501
+   inl= 272 good= 336 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_06_confusion.png 1605x501
+word/media/image49.png 1246x682
+   inl= 458 good= 625 nb_imgs\c65_171_png_138.png 1969x1083
+   inl= 458 good= 625 nb_imgs\c42_43_png_028.png 1969x1083
+   inl= 458 good= 625 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_03_roc_family.png 1969x1083
+word/media/image50.png 1366x359
+   inl=  23 good=  51 nb_imgs\c65_189_png_144.png 1925x469
+   inl=  23 good=  51 nb_imgs\c42_49_png_034.png 1925x469
+   inl=  23 good=  51 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_09_metric_bars.png 1925x469
+word/media/image51.png 1365x674
+   inl= 470 good= 650 nb_imgs\c65_177_png_140.png 1969x975
+   inl= 470 good= 650 nb_imgs\c42_45_png_030.png 1969x975
+   inl= 470 good= 650 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_05_threshold_analysis.png 1969x975
+word/media/image52.png 1366x372
+   inl= 197 good= 261 nb_imgs\c65_27_png_090.png 1969x539
+   inl= 197 good= 261 nb_imgs\c42_68_png_046.png 1969x539
+   inl= 197 good= 261 C:\graduation face id\New folder (17)\sentinel_work_casia\results\graphs\casia_08_box_violin.png 1969x539
+word/media/image53.png 1125x685
+   inl= 504 good= 654 nb_imgs\c65_39_png_094.png 1968x1199
+   inl= 504 good= 654 C:\graduation face id\New folder (17)\sentinel_work_casia\results\graphs\casia_12_embedding_space.png 1968x1199
+   inl= 500 good= 656 nb_imgs\c42_72_png_050.png 1968x1199
+word/media/image54.png 1366x373
+   inl= 474 good= 535 nb_imgs\c65_42_png_095.png 1969x539
+   inl= 474 good= 535 nb_imgs\c42_73_png_051.png 1969x539
+   inl= 474 good= 535 C:\graduation face id\New folder (17)\sentinel_work_casia\results\graphs\casia_13_per_identity.png 1969x539
+word/media/image55.png 937x684
+   inl= 333 good= 355 nb_imgs\c65_33_png_092.png 2079x1514
+   inl= 333 good= 355 C:\graduation face id\New folder (17)\sentinel_work_casia\results\graphs\casia_10_encrypted_template.png 2079x1514
+   inl=  62 good=  84 nb_imgs\c42_70_png_048.png 2079x1514
+word/media/image56.png 1366x423
+   inl= 301 good= 359 nb_imgs\c65_21_png_088.png 1605x501
+   inl= 301 good= 359 nb_imgs\c42_66_png_044.png 1605x501
+   inl= 301 good= 359 C:\graduation face id\New folder (17)\sentinel_work_casia\results\graphs\casia_06_confusion.png 1605x501
+word/media/image57.png 1364x357
+   inl=  18 good=  74 nb_imgs\c65_213_png_152.png 1969x539
+   inl=  18 good=  74 nb_imgs\c49_14_png_069.png 1969x539
+   inl=  18 good=  74 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_23_prng.png 1969x539
+word/media/image58.png 1361x328
+   inl= 146 good= 221 nb_imgs\c65_30_png_091.png 1925x469
+   inl= 146 good= 221 nb_imgs\c42_69_png_047.png 1925x469
+   inl= 146 good= 221 C:\graduation face id\New folder (17)\sentinel_work_casia\results\graphs\casia_09_metric_bars.png 1925x469
+word/media/image59.png 1366x353
+   inl=  24 good=  62 nb_imgs\c65_201_png_148.png 1969x539
+   inl=  24 good=  62 nb_imgs\c42_53_png_038.png 1969x539
+   inl=  24 good=  62 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_13_per_identity.png 1969x539
+word/media/image60.png 1246x682
+   inl= 220 good= 328 nb_imgs\c65_66_png_103.png 1969x1083
+   inl= 220 good= 328 nb_imgs\c42_23_png_015.png 1969x1083
+   inl= 220 good= 328 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_03_roc_family.png 1969x1083
+word/media/image61.png 1366x369
+   inl=  43 good= 129 nb_imgs\c65_69_png_104.png 1639x539
+   inl=  43 good= 129 nb_imgs\c42_24_png_016.png 1639x539
+   inl=  43 good= 129 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_04_gar_far.png 1639x539
+word/media/image62.png 1366x369
+   inl= 141 good= 219 nb_imgs\c65_90_png_111.png 1986x544
+   inl= 141 good= 219 nb_imgs\c42_31_png_023.png 1986x544
+   inl= 141 good= 219 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_11_unlinkability_attack.png 1986x544
+word/media/image63.png 1366x447
+   inl=  56 good= 144 nb_imgs\c65_168_png_137.png 1639x539
+   inl=  56 good= 144 nb_imgs\c42_42_png_027.png 1639x539
+   inl=  56 good= 144 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_02_distribution_overlay.png 1639x539
+word/media/image64.png 1365x674
+   inl=  42 good= 156 nb_imgs\c65_165_png_136.png 1969x975
+   inl=  42 good= 156 nb_imgs\c42_41_png_026.png 1969x975
+   inl=  42 good= 156 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_01_distributions.png 1969x975
+word/media/image65.png 1366x368
+   inl=  38 good= 100 nb_imgs\c65_186_png_143.png 1969x539
+   inl=  38 good= 100 nb_imgs\c42_48_png_033.png 1969x539
+   inl=  38 good= 100 C:\graduation face id\New folder (17)\sentinel_work_pins\results\graphs\pins_08_box_violin.png 1969x539
+word/media/image66.png 1247x686
+   inl= 155 good= 256 nb_imgs\c65_129_png_124.png 1968x1083
+   inl= 155 good= 256 nb_imgs\c42_7_png_006.png 1968x1083
+   inl= 155 good= 256 C:\graduation face id\New folder (17)\sentinel_work_lfw\results\graphs\lfw_07_correlation.png 1968x1083
+word/media/image67.png 1437x395
+   inl=  76 good= 138 nb_imgs\c65_75_png_106.png 1605x501
+   inl=  76 good= 138 nb_imgs\c42_26_png_018.png 1605x501
+   inl=  76 good= 138 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_06_confusion.png 1605x501
+word/media/image68.png 942x688
+   inl=   7 good=  29 nb_imgs\c65_87_png_110.png 2075x1514
+   inl=   7 good=  29 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_10_encrypted_template.png 2075x1514
+   inl=   7 good=  28 nb_imgs\c42_30_png_022.png 2075x1514
+word/media/image69.png 1113x674
+   inl=  42 good= 142 nb_imgs\c65_93_png_112.png 1968x1199
+   inl=  42 good= 142 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_12_embedding_space.png 1968x1199
+   inl=  41 good= 144 nb_imgs\c42_32_png_024.png 1968x1199
+word/media/image70.png 1425x614
+   inl=  81 good= 220 nb_imgs\c65_72_png_105.png 1969x975
+   inl=  81 good= 220 nb_imgs\c42_25_png_017.png 1969x975
+   inl=  81 good= 220 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_05_threshold_analysis.png 1969x975
+word/media/image71.png 2100x868
+   inl=  16 good=  31 nb_imgs\c65_72_png_105.png 1969x975
+   inl=  16 good=  31 nb_imgs\c42_25_png_017.png 1969x975
+   inl=  16 good=  31 C:\graduation face id\New folder (17)\sentinel_work_celebrity\results\graphs\celebrity_05_threshold_analysis.png 1969x975

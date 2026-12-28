@@ -1,0 +1,10 @@
+=== original: Table 10 mentions ===
+[618] In Table 10, the AUC, EER, and FRR are compared over the three evaluation contexts. AUC does not change much, showing stable overall performance in terms of ranking score after having applied token protection. In the own-token case, the EER is slightly higher than for the other cases, but in the same case the FRR decreases for fixed FAR values. In other words, some kind of compromise is happening 
+=== original: embedding geometry caption ===
+[534] (Fig Caption) 'Fig. 7. Embedding geometry und'
+[541] (Fig Caption) 'er shared-key and per-user transformations'
+=== original: As visualized in Fig ===
+[539] As visualized in Fig. 4, we can gain more awareness about the behavior of facial embeddings from a geometric perspective before and after performing an orthogonal transformation, which is dependent on the key. PCA embeddings have been used to portray the locations of 72 facial embeddings (from 12 identities, with six embeddings each). The original embedding shows clusters of points, based on their
+=== original: Figure 11/12 mentions ===
+[748] Figure 11 shows box plots that indicate authentic scores are around 0.41 while impostor scores are close to zero. In contrast, violin plots display authentic and impostor score distributions as narrow
+[749] In the histogram in Figure 12, we see that the authentic scores are much different from impostor scores, with a big gap. This means the authentic and impostor scores have separate distributions that d

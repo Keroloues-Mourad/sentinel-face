@@ -1,0 +1,13 @@
+used 59 media 71 unused 12
+UNUSED word/media/image1.jpeg 6869 bytes
+UNUSED word/media/image52.png 69249 bytes
+UNUSED word/media/image53.png 308331 bytes
+UNUSED word/media/image54.png 83455 bytes
+UNUSED word/media/image55.png 215770 bytes
+UNUSED word/media/image56.png 78987 bytes
+UNUSED word/media/image57.png 383583 bytes
+UNUSED word/media/image58.png 54918 bytes
+UNUSED word/media/image60.png 210727 bytes
+UNUSED word/media/image64.png 366220 bytes
+UNUSED word/media/image69.png 548188 bytes
+UNUSED word/media/image70.png 333318 bytes

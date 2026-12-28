@@ -1,0 +1,3 @@
+2.18450: paras [] tables [15]
+2.19725: paras [] tables [15]
+1.92400: paras [] tables [15]

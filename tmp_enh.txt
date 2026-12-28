@@ -1,0 +1,11 @@
+image5 585x646 -> crop 586 -> 1755x1758  bytes 1342421
+image6 733x472 -> crop 455 -> 2199x1365  bytes 1488071
+image7 751x484 -> crop 466 -> 2253x1398  bytes 1518485
+image8 680x602 -> crop 546 -> 2040x1638  bytes 1498103
+image9 694x569 -> crop 549 -> 2082x1647  bytes 1638716
+image10 640x412 -> crop 396 -> 1920x1188  bytes 1169532
+image11 712x458 -> crop 441 -> 2136x1323  bytes 1357086
+image12 631x558 -> crop 507 -> 1893x1521  bytes 1249640
+image13 712x357 -> crop 343 -> 2136x1029  bytes 1201915
+image14 693x485 -> crop 467 -> 2079x1401  bytes 1406567
+image15 717x524 -> crop 505 -> 2151x1515  bytes 1544017

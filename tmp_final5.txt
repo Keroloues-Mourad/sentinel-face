@@ -1,0 +1,35 @@
+[457] (H2_First)
+The results show that there is almost no difference between generators in terms of recognition ability in most of the cases. With the exceptions of Celebrity dataset scenarios which showed different values of EER – AES-CTR demonstrated EER equal to 0.199% while that of PCG64 was 0.250%.
+
+[458] (H2_First)
+Even though recognition parameters are almost equal from the security perspective the generators differ significantly. This study uses AES-256-CTR as secure solution unlike PCG64 which is merely non-secure one.
+
+[459] (Heading 2)
+Statistical Randomness Evaluation Using NIST SP 800-22
+
+[460] (PARA_Indent)
+The security of the proposed cancellable templates depends on the unpredictability of the cryptographic material used to derive the projection matrices and the per-template salts. A biased or structured random stream would reduce the effective key space and could leak information about the transformation. The four random sources used by the framework were therefore subjected to the complete NIST SP 800-22 Rev. 1a statistical test suite [38]: (i) the AES-256-CTR keystream that drives the projection-matrix generator (S1); (ii) the HKDF-SHA256 seeds derived from the master key, salt, and identity/version context (S2); (iii) the 16-byte salts produced by the operating-system CSPRNG (S3); and (iv) the sign bits of the protected template obtained after the key-dependent orthogonal projection (S4).
+
+[461] (PARA_Indent)
+For each source, 40 independent sequences of 1,000,000 bits were generated, giving 40,000,000 bits per source. All fifteen tests of the suite were applied at a significance level of α = 0.01. A sequence passes a test when its p-value is at least 0.01. Following the NIST decision procedure, a source passes a test when the proportion of passing sequences lies within 1 − α − 3√(α(1 − α)/m), and the p-values of each sub-test are uniformly distributed. Uniformity was checked with a chi-square test over ten equiprobable bins and Bonferroni-adjusted across sub-tests. Tests that require more cycles than a sequence provides are reported as not applicable (N/A). S4 is included as a controlled validation of the binarisation stage. For each sequence, 512-dimensional vectors drawn from an isotropic standard normal distribution are transformed with a fresh key-dependent orthogonal matrix, and the sign of each component is retained. Because an orthogonal transform preserves isotropy, this construction is expected to yield unbiased sign bits; the test therefore verifies that the projection and binarisation implementation introduces no statistical defect. Sign bits extracted from real face embeddings are not isotropic, so their statistics depend on the dataset and are not covered by this controlled check.
+
+[462] (Table Caption)
+Table XIX. NIST SP 800-22 pass rates for the four randomness sources (40 sequences × 1,000,000 bits per source, α = 0.01).
+
+[463] (PARA_Indent)
+Table XIX reports the per-test pass rates for the four sources. All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test falling outside the NIST acceptance region. The smallest Bonferroni-adjusted uniformity p-value was 6.28 × 10⁻³ (S3), well above the 10⁻⁴ decision threshold, and the largest observed single-sequence shortfall remained within the proportion interval allowed by the NIST rule. Fig. 45 summarises the pass rates as a heat map.
+
+[464] (PARA_Indent)
+The results confirm that the AES-256-CTR keystream, the HKDF-SHA256 derived seeds, and the operating-system salts behave as random streams under the battery. This supports the assumption that the projection matrices are drawn from a sufficiently large and unstructured key space and that the salt does not introduce detectable bias. The sign-bit stream of the protected template also passes all tests, as expected for an orthogonal transform applied to isotropic inputs. This confirms that the projection and binarisation code path introduces no detectable statistical bias, although it should be read as an implementation-level validation rather than as a claim about sign bits extracted from real, non-isotropic face embeddings. It should be emphasised that passing NIST SP 800-22 is a necessary but not sufficient condition for cryptographic security. The suite detects statistical defects, but it does not replace a formal security proof, key-management analysis, or side-channel evaluation, and it validates the statistical output of the generator rather than the secrecy of the master key. Within these limits, the results provide quantitative evidence that the randomness sources used by Sentinel Face do not exhibit the biases that would undermine the cancellable-template construction.
+
+[465] (Heading 2)
+Evaluating a Reconstruction Attack Using a Template
+
+[466] (PARA_Indent)
+We evaluated a reconstruction attack using a reconstruction template, with an aim to enable an adversary to reconstruct face images from a biometric representation that was leaked using two reconstruction techniques, namely ridge regression, and a nearest neighbour's approach.
+
+[467] (PARA_Indent)
+The use of SSIM (structural similarity index measure) metric enabled us to measure the similarity of reconstructed face images to the corresponding original image. High SSIM values suggested that face images reconstructed were quite similar to the original image.
+
+[468] (PARA_Indent)
+Table XX summarizes the average values of SSIM for the raw embedding leakage scenario and the protected per-user-key scenario.

@@ -1,0 +1,47 @@
+[13] shapes=0 style=Fig Caption | Fig. 1. Basic Face Recognition-Based Authentication Technique [2],[3].
+[30] shapes=0 style=Fig Caption | Fig. 2. Outline of the paper organization
+[43] shapes=0 style=Fig Caption | Fig. 3. Proposed Enrollment Template Generation and Secure Storage.
+[133] shapes=0 style=Normal | Fig. 4. Proposed Template Authentication Generation and Secure Storage
+[507] shapes=0 style=Fig Caption | Fig. 5. Score distributions across template-protection scenarios.
+[514] shapes=0 style=Fig Caption | Fig. 6. Verification confusion matrices at an impostor FAR target
+[526] shapes=1 style=Fig Caption | Fig. 7. Embedding geometry under shared-key and per-user transformations.
+[539] shapes=0 style=Fig Caption | Fig. 8. Genuine acceptance rate across false acceptance constraints.
+[546] shapes=0 style=Fig Caption | Fig. 9. Headline verification metrics across three protection scenarios.
+[557] shapes=0 style=Fig Caption | Fig. 10. ROC, DET, and precision-recall evaluation of verification performance
+[562] shapes=0 style=Fig Caption | Fig. 11. Genuine and impostor cosine-score densities and overlap
+[567] shapes=0 style=Fig Caption | Fig. 12. Decision-threshold sensitivity and balanced-accuracy analysis.
+[572] shapes=0 style=Fig Caption | Fig. 13. Score distribution analysis across evaluation scenarios.
+[576] shapes=0 style=Normal | Figure below demonstrates the differences between genuine and impostor score distributions based on all three settings. It is evident that box plots indicate si
+[578] shapes=0 style=Fig Caption | Fig. 14. Correlation and score-separation analysis of protected templates.
+[584] shapes=0 style=Fig Caption | Fig. 15. Confusion matrices at FAR ≤ 0.001.
+[590] shapes=0 style=Fig Caption | Fig. 16. Embedding space before and after template protection.
+[594] shapes=0 style=Fig Caption | Fig. 17. GAR performance as a function of FAR.
+[600] shapes=1 style=Fig Caption | Fig. 18. Encrypted-template behavior after cancellable protection and AES-256-GCM encryption.
+[605] shapes=0 style=Fig Caption | Fig. 19. Headline verification metrics per scenario.
+[610] shapes=0 style=Fig Caption | Fig. 20. Identity-level analysis of mean genuine scores.
+[616] shapes=0 style=Fig Caption | Fig. 21. ROC-family evaluation curves.
+[620] shapes=0 style=Fig Caption | Fig. 22. Genuine and impostor score distributions.
+[624] shapes=0 style=Fig Caption | Fig. 23. Threshold analysis for FAR, FRR, EER, CDFs, and balanced accuracy.
+[629] shapes=0 style=Fig Caption | Fig. 24. Score distributions across protection scenarios.
+[634] shapes=0 style=Fig Caption | Fig. 25. Correlation and score-separation analysis.
+[639] shapes=0 style=Fig Caption | Fig. 26. Embedding spaces and cosine-similarity matrices.
+[644] shapes=0 style=Fig Caption | Fig. 27. Verification summary metrics across protection scenarios.
+[649] shapes=0 style=Fig Caption | Fig. 28. Cancellable-template and encrypted-storage diagnostics.
+[654] shapes=1 style=Fig Caption | Fig. 29. Confusion matrices at FAR ≤ 0.001.
+[658] shapes=0 style=Fig Caption | Fig. 30. ROC, DET and precision–recall evaluation.
+[663] shapes=0 style=Fig Caption | Fig. 31. Genuine and impostor cosine-score distributions.
+[668] shapes=0 style=Fig Caption | Fig. 32. Threshold sensitivity and operating-point analysis.
+[672] shapes=0 style=Fig Caption | Fig. 33. Synthetic verification scores and identification performance.
+[676] shapes=0 style=Fig Caption | Fig. 34. ROC, DET, and precision–recall performance.
+[682] shapes=0 style=Fig Caption | Fig. 35. Identity-wise, genuine score variation.
+[685] shapes=0 style=Fig Caption | Fig. 36. Unlinkability and known-pair attack resistance.
+[690] shapes=0 style=Fig Caption | Fig. 37. Overlaid genuine and impostor score distributions.
+[694] shapes=0 style=Fig Caption | Fig. 38. Correlation-score distributions and tail behavior.
+[698] shapes=0 style=Fig Caption | Fig. 39. Box, violin, and mean–standard deviation score summaries.
+[700] shapes=0 style=Normal | Fig. 39 shows box plots that indicate authentic scores are around 0.41 while impostor scores are close to zero. In contrast, violin plots display authentic and 
+[704] shapes=0 style=Fig Caption | Fig. 40. Genuine–impostor score correlation and separability.
+[707] shapes=0 style=Fig Caption | Fig. 41. Confusion matrices at a low false acceptance rate.
+[712] shapes=0 style=Fig Caption | Fig. 42. Cancellable-template and encrypted ciphertext diagnostics.
+[717] shapes=0 style=Fig Caption | Fig. 43. Original and protected embedding structure.
+[720] shapes=0 style=Fig Caption | Fig. 44. Decision thresholds and operating characteristics.
+[724] shapes=0 style=Fig Caption | Fig. 45. NIST SP 800-22 pass-rate heat map for the four randomness sources (S1–S4) across the fifteen tests.

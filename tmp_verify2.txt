@@ -1,0 +1,140 @@
+paragraphs 778 tables 25
+BAD 'casia': []
+BAD 'webface': []
+BAD '7.318': []
+BAD 'four benchmark': []
+BAD 'four facial': []
+BAD 'four datasets': []
+BAD 'four different': []
+BAD '  dataset': []
+---- table captions in paragraphs ----
+[338] TABLE III. COMPARISON OF THREE DATASETS
+[342] TABLE IV. NOMINAL 70:30 IMAGE-LEVEL PARTITION
+[349] TABLE V. ILLUSTRATIVE GENUINE-PAIR CALCULATION
+[354] TABLE VI. RECOMMENDED VERIFICATION METRICS
+[358] TABLE VII. DEMOGRAPHIC AND PAIR REPORTING STATUS
+[363] TABLE VIII. LFW SPECIFICATIONS
+[367] TABLE IX. LFW PAIR-RELATIONSHIP EXAMPLES
+[377] TABLE X. PINS FACE RECOGNITION SPECIFICATIONS
+[380] TABLE XI. ILLUSTRATIVE PINS VERIFICATION PAIRS
+[390] TABLE XII. CELEBRITY DATASET SPECIFICATIONS
+[393] TABLE XIII. ILLUSTRATIVE CELEBRITY PAIR EXAMPLES
+[397] TABLE XIV. EXPERIMENTAL REPORTING CHECKLIST
+[407] Table XV summarizes the main recognition results obtained from the three datasets.
+[408] Table XV. Recognition Performance under Different Protection Scenarios
+[433] The ROC analysis results provide additional insight into the system performance based on the numerical values obtained from Table XV.
+[446] Table XVI presents the resulting EER values for the three datasets.
+[447] Table XVI. Ablation Results for Projection Dimension and Projection Type
+[454] Table XVII compares the AUC and EER values obtained using both configurations.
+[455] Table XVII. Comparison of AES-CTR and PCG64
+[462] Table XVIII. NIST SP 800-22 pass rates for the four randomness sources (40 sequences × 1,000,000 bits per source, α = 0.01).
+[468] Table XIX summarizes the average values of SSIM for the raw embedding leakage scenario and the protected per-user-key scenario.
+[470] Table XIX. Face Reconstruction Attack Results Using SSIM
+[476] Table XX presents the results of the revocation experiment.
+[477] Table XX. Template Revocation and Vault Evaluation
+[481] Table XXI presents the roles of each of the cryptographic solutions used.
+[482] Table XXI. Cryptographic Components of the Proposed Secure Vault
+[489] Table XXII. Linkage Evaluation Status
+[496] Table XXIII provides a qualitative comparison between the proposed framework and selected related approaches.
+[497] Table XXIII. Qualitative Comparison with Existing Biometric Template Protection Methods
+[501] TABLE XXIV. Biometric verification performance under the protected own-token scenario
+[610] In Table XXIII, the AUC, EER, and FRR are compared over the three evaluation contexts. AUC does not change much, showing stable overall performance in terms of 
+---- figure captions ----
+[10] Traditional authentication mechanisms primarily rely on passwords and Personal Identification Numbers (PINs) to verify users' identities. Ho
+[13] Figure 1. Basic Face Recognition-Based Authentication Technique [2],[3].
+[30] Figure 2. Outline of the paper organization
+[41] The enrollment stage is the initial phase of the proposed Sentinel Face framework. Its primary objective is to transform a user's facial ima
+[43] Figure 3. Proposed Enrollment Template Generation and Secure Storage.
+[133]                                 Figure 4. Proposed Template Authentication Generation and Secure Storage
+[463] All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test fallin
+[507] Fig. 5. Score distributions across template-protection scenarios.
+[514] Fig. 6. Verification confusion matrices at an impostor FAR target
+[526] Fig. 7. Embedding geometry und
+[531] As visualized in Fig. 4, we can gain more awareness about the behavior of facial embeddings from a geometric perspective before and after pe
+[541] Fig. 8. Genuine acceptance rate across false acceptance constraints.
+[548] Fig. 9. Headline verification metrics across three protection scenarios.
+[559] Fig. 10. ROC, DET, and precision-recall evaluation of verification performance
+[564] Fig. 11. Genuine and impostor cosine-score densities and overlap
+[569] Fig. 12. Decision-threshold sensitivity and balanced-accuracy analysis.
+[574] Fig. 13. Score distribution analysis across evaluation scenarios.
+[580] Fig. 14. Correlation and score-separation analysis of protected templates.
+[586] Fig. 15. Confusion matrices at FAR ≤ 0.001.
+[592] Fig. 16. Embedding space before and after template protection.
+[596] Fig. 17. GAR performance as a function of FAR.
+[602] Fig. 18. Encrypted-template behavior after cancellable protection and AES-256-GCM encryption.
+[607] Fig. 19. Headline verification metrics per scenario.
+[612] Fig. 20. Identity-level analysis of mean genuine scores.
+[618] Fig. 21. ROC-family evaluation curves.
+[622] Fig. 22. Genuine and impostor score distributions.
+[626] Fig. 23. Threshold analysis for FAR, FRR, EER, CDFs, and balanced accuracy.
+[631] Fig. 24. Score distributions across protection scenarios.
+[636] Fig. 25. Correlation and score-separation analysis.
+[641] Fig. 26. Embedding spaces and cosine-similarity matrices.
+[646] Fig. 27. Verification summary metrics across protection scenarios.
+[651] Fig. 28. Cancellable-template and encrypted-storage diagnostics.
+[656] Fig. 29. Confusion matrices at FAR ≤ 0.001.
+[660] Fig. 30. ROC, DET and precision–recall evaluation. 
+[665] Fig. 31. Genuine and impostor cosine-score distributions. 
+[670] Fig. 32. Threshold sensitivity and operating-point analysis.
+[674] Fig. 33. Synthetic verification scores and identification performance.
+[678] Fig. 34. ROC, DET, and precision–recall performance.
+[684] Fig. 35. Identity-wise, genuine score variation.
+[687] Fig. 36. Unlinkability and known-pair attack resistance.
+[692] Fig. 37. Overlaid genuine and impostor score distributions.
+[696] Fig. 38. Correlation-score distributions and tail behavior.
+[700] Fig. 39. Box, violin, and mean–standard deviation score summaries.
+[702] Figure 11 shows box plots that indicate authentic scores are around 0.41 while impostor scores are close to zero. In contrast, violin plots 
+[703] In the histogram in Figure 12, we see that the authentic scores are much different from impostor scores, with a big gap. This means the auth
+[706] Fig. 40. Genuine–impostor score correlation and separability.
+[709] Fig. 41. Confusion matrices at a low false acceptance rate.
+[714] Fig. 42. Cancellable-template and encrypted ciphertext diagnostics.
+[719] Fig. 43. Original and protected embedding structure.
+[722] Fig. 44. Decision thresholds and operating characteristics.
+[726] Fig. 45. NIST SP 800-22 pass-rate heat map for the four randomness sources (S1–S4) across the fifteen tests.
+---- NIST area ----
+[455] (Table Caption) Table XVII. Comparison of AES-CTR and PCG64
+[456] (Table Caption) 
+[457] (H2_First) The results show that there is almost no difference between generators in terms of recognition ability in most of the cases. With the exceptions of Celebrity dataset scenarios which showed different values of EER – AES-CTR demonstrated EER equal to 0.199% whil
+[458] (H2_First) Even though recognition parameters are almost equal from the security perspective the generators differ significantly. This study uses AES-256-CTR as secure solution unlike PCG64 which is merely non-secure one.
+[459] (Heading 2) Statistical Randomness Evaluation Using NIST SP 800-22
+[460] (PARA_Indent) The security of the proposed cancellable templates depends on the unpredictability of the cryptographic material used to derive the projection matrices and the per-template salts. A biased or structured random stream would reduce the effective key space and co
+[461] (PARA_Indent) For each source, 40 independent sequences of 1,000,000 bits were generated, giving 40,000,000 bits per source. All fifteen tests of the suite were applied at a significance level of α = 0.01. A sequence passes a test when its p-value is at least 0.01. Followin
+[462] (Table Caption) Table XVIII. NIST SP 800-22 pass rates for the four randomness sources (40 sequences × 1,000,000 bits per source, α = 0.01).
+[463] (PARA_Indent) All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test falling outside the NIST acceptance region. The smallest Bonferroni-adjusted uniformity p-value was 6.28 × 10⁻³ (S3), well abo
+[464] (PARA_Indent) The results confirm that the AES-256-CTR keystream, the HKDF-SHA256 derived seeds, and the operating-system salts behave as random streams under the battery. This supports the assumption that the projection matrices are drawn from a sufficiently large and unst
+[465] (Heading 2) Evaluating a Reconstruction Attack Using a Template
+[466] (PARA_Indent) We evaluated a reconstruction attack using a reconstruction template, with an aim to enable an adversary to reconstruct face images from a biometric representation that was leaked using two reconstruction techniques, namely ridge regression, and a nearest neig
+[467] (PARA_Indent) The use of SSIM (structural similarity index measure) metric enabled us to measure the similarity of reconstructed face images to the corresponding original image. High SSIM values suggested that face images reconstructed were quite similar to the original ima
+[468] (PARA_Indent) Table XIX summarizes the average values of SSIM for the raw embedding leakage scenario and the protected per-user-key scenario.
+[469] (Normal) 
+[470] (Table Caption) Table XIX. Face Reconstruction Attack Results Using SSIM
+[471] (Normal) 
+[472] (H2_First) This study shows that the representation with per-user encryption-based provides reconstruction similarity, which is smaller than that of reconstruction through raw embeddings on the studied dataset using these approaches to reconstruction. 
+[473] (H2_First) The same effect can be seen for both Ridge and neighbor-based reconstruction. At the same time, in some instances the value of SSIM becomes zero, while in others it may depend on the dataset itself. In other words, these experiments prove the decrease in recon
+[474] (Heading 2) Template Revocation Evaluation
+[475] (Table Caption) The proposed framework enables the deletion of a template using a new random salt along with a new template version, which is a simple increase in the value of the template version. The new values generated are then used to construct a new transformation matri
+[476] (Table Caption) Table XX presents the results of the revocation experiment.
+[477] (Table Caption) Table XX. Template Revocation and Vault Evaluation
+[478] (PARA) The findings show that real users can get an acceptable score of verification from a reissued template as well. The cosine similarities between the original and reissued versions are approximately zero in all three datasets, and this indicates the low similari
+[479] (Heading 2) Secure Storage and Related Cryptographic Components 
+[480] (PARA) The system we introduced uses an architecture for a storage vault to secure the stored biometric data. ML-KEM-768 is used for key encapsulation, HKDF-SHA256 is utilized to derive an encryption key, and AES-256-GCM provides an authenticated encryption solution.
+[481] (PARA) Table XXI presents the roles of each of the cryptographic solutions used.
+[482] (Table Caption) Table XXI. Cryptographic Components of the Proposed Secure Vault
+[483] (PARA_Indent) The vault provides the means of using an authenticated encryption to ensure that the data as well as metadata associated with the stored data is safe and cannot be modified or accessed by a non-authorized party. In addition, the data about private keys is safe
+[484] (PARA_Indent) It is important for you to remember that ML-KEM-768 provides the mechanism of key encapsulation in the process of encryption of biometric templates, whereas AES-256-GCM performs encryption and authentication of the data stored in the vault.
+[485] (PARA_Indent) The use of ML-KEM-768 in this project gives the opportunity to integrate the encryption mechanism into the design process regarding the effects of post-quantum computing technologies; however, this does not mean that there are post-quantum secure components in
+[486] (Heading 2) Unlinkability Evaluation
+[487] (PARA_Indent) Unlinkability is an essential security trait of cancellable biometric systems because it prevents an attacker from determining if or not two protected templates which were created from different sets of transformation parameters are from the same subject.
+[488] (PARA_Indent) The proposed framework introduces a method for carrying out a procedure for template linkage verification. However, all the obtained AUC values for all three datasets were NaN.
+[489] (Table Caption) Table XXII. Linkage Evaluation Status
+[490] (PARA_Indent) The above-mentioned results are not sufficient to prove that the described system has a property of unlinkability. Although different types of salts and transformation matrices enable the system to provide the functionality of renderability, the system cannot 
+[491] (PARA_Indent) Thus, a more rigorous evaluation of the system's unlinkability by the means of proper traceability metrics, and a specially constructed crossmatch attack is required.
+[492] (Heading 2) Comparison with Existing Methods 
+[493] (Table Caption) Numerous studies have investigated the protection of the template using biometric data via a range of methods, including cryptographic schemes, random projection, and deep learning-based models. 
+[494] (Table Caption) Ali et al. (2024) explored cancellable face templates using deep features and random projection in a study dealing with characteristics of face templates security such as revocability and unlinkability. 
+[495] (Table Caption) Along with the studies mentioned above, other studies on the subject of template security using face biometric were conducted such as in (Tarek, 2022), where the biometric bio-cryptosystem is suggested, and again Tarek in (2023) proposed utilizing random proje
+[496] (Table Caption) Table XXIII provides a qualitative comparison between the proposed framework and selected related approaches.
+[497] (Table Caption) Table XXIII. Qualitative Comparison with Existing Biometric Template Protection Methods
+[498] (PARA_Indent) The framework combines the use of pre-trained ArcFace-R50 as the mechanism for feature extraction together with key- dependent orthogonal random. The framework has a template refresh system as well as a secure vault using ML-KEM-768, HKDF-SHA256 and AES-256-GC
+[499] (PARA_Indent) There is a difference from some other approaches where the focus is made on how one can change biometrics, but in this case, everything happens in one system with face recognition, cancellable template generation, cancellation, verification, identification and
+[500] (PARA_Indent) One can only make a real comparison between different implementations once all of them will have the same dataset, evaluation protocols and metrics.

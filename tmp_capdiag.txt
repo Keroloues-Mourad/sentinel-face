@@ -1,0 +1,11 @@
+word/media/image5.png 585x646 content_rows 8..636 cap 626..636 h=11 gap=49 fig_bottom=576 capspan=(8, 421) capink=1328
+word/media/image6.png 733x472 content_rows 6..465 cap 459..465 h=7 gap=10 fig_bottom=448 capspan=(6, 195) capink=589
+word/media/image7.png 751x484 content_rows 6..477 cap 471..477 h=7 gap=11 fig_bottom=459 capspan=(7, 199) capink=568
+word/media/image8.png 680x602 content_rows 8..593 cap 583..593 h=11 gap=46 fig_bottom=536 capspan=(9, 513) capink=1428
+word/media/image9.png 694x569 content_rows 7..561 cap 553..561 h=9 gap=12 fig_bottom=540 capspan=(6, 184) capink=592
+word/media/image10.png 640x412 content_rows 5..406 cap 401..406 h=6 gap=10 fig_bottom=390 capspan=(6, 169) capink=429
+word/media/image11.png 712x458 content_rows 6..451 cap 445..451 h=7 gap=10 fig_bottom=434 capspan=(6, 189) capink=502
+word/media/image12.png 631x558 content_rows 7..549 cap 541..549 h=9 gap=43 fig_bottom=497 capspan=(9, 455) capink=1138
+word/media/image13.png 712x357 content_rows 4..352 cap 347..352 h=6 gap=8 fig_bottom=338 capspan=(6, 188) capink=435
+word/media/image14.png 693x485 content_rows 6..478 cap 472..478 h=7 gap=11 fig_bottom=460 capspan=(6, 184) capink=531
+word/media/image15.png 717x524 content_rows 6..517 cap 509..517 h=9 gap=11 fig_bottom=497 capspan=(6, 190) capink=618

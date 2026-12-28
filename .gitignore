@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.vault_passphrase
+cam_vault/
+sentinel_work*/
+insightface/
+.ipynb_checkpoints/

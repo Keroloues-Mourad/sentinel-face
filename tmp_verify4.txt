@@ -1,0 +1,43 @@
+=== T15 average ===
+Scenario | Average AUC | Average EER (%)
+Unprotected | 0.98876 | 2.18450
+Protected – Stolen Token | 0.98876 | 2.19725
+Protected – Own Token | 0.98945 | 1.92400
+=== paras 428-456 ===
+[428] (Table Caption) ''
+[429] (H2_First) 'The Protected Own-Token scenario attained the highest AUC and the lowest EER across the three scenarios analysed, indicating that the usage of independent transformation keys may b'
+[430] (Heading 2) 'Receiver Operating Characteristic (ROC) Curve and Error Rates Analysis'
+[431] (PARA_Indent) 'The Receiver Operating Characteristic (ROC) curve is utilized for assessing the capability of an authentication system to identify real and forged users at multiple decision thresh'
+[432] (PARA_Indent) 'The Area under the curve (AUC) is the summary representation of the discrimination power of an authentication system. A large AUC value signifies higher discrimination power of the'
+[433] (PARA_Indent) 'The ROC analysis results provide additional insight into the system performance based on the numerical values obtained from Table XV.'
+[434] (Normal) ''
+[435] (PARA_Indent) ''
+[436] (Normal) ''
+[437] (Heading 2) 'Analysis of the Protection Based on Cancellable Templates'
+[438] (PARA_Indent) 'A key-dependent orthogonal random transformation is applied to normalized facial templates in the proposed system. This random matrix depends upon a secret master key, a randomly g'
+[439] (PARA_Indent) 'Since cosine similarity remains preserved under orthogonal transformations, it is possible to conduct verification by comparing transformation representations, which avoids compari'
+[440] (PARA_Indent) 'From the experimental results we see that in the protected stolen-token scenario recognition performance approaches that of the unprotected baseline. This is expected as an attacke'
+[441] (PARA_Indent) 'Whereas, in the protected own-token scenario, each user is assigned different transformation credentials thus when an impostor uses an independent token an entirely different trans'
+[442] (PARA_Indent) 'However, this is dataset dependent. For example, in the PINs dataset the EER value for the protected own-token scenario reaches 0.043% while for the baseline it reaches 0.267%. Mea'
+[443] (Heading 2) 'Analysis of Effect of Projection Dimension and Type'
+[444] (PARA_Indent) 'To analyze the influence of projection dimension and type of projection on the performance of the authentication system, we conducted an ablation study.'
+[445] (PARA_Indent) 'Five dimensions of projection were examined: 512, 384, 256, 128, and 64. Two types of projection were analysed: orthogonal and Gaussian. During this study, EER was considered at bo'
+[446] (Table Caption) 'Table XVI presents the resulting EER values for the three datasets.'
+[447] (Table Caption) 'Table XVI. Ablation Results for Projection Dimension and Projection Type'
+[448] (Table Caption) ''
+[449] (PARA_Indent) 'As the experiments reveal, decreasing the dimensionality of the projection often leads to an increase in EER performance especially for dimensions equal to 64. This means that low-'
+[450] (PARA_Indent) 'The results of the orthogonal projection are promising in comparison with different databases. Nevertheless, it cannot be said that there exists a single optimal way to apply ortho'
+[451] (PARA_Indent) 'The choice of the projection dimensionality should consider not only the level of recognition performance, but also some specifics of an application in question.'
+[452] (Heading 2) 'Evaluation of Pseudo-Random Number Generator'
+[453] (Table Caption) 'Two pseudo-random number generator configurations were considered for integration in the proposed framework: AES-256-CTR, and PCG64. During evaluation, the AES-256-CTR was utilized'
+[454] (Table Caption) 'Table XVII compares the AUC and EER values obtained using both configurations.'
+[455] (Table Caption) 'Table XVII. Comparison of AES-CTR and PCG64'
+[456] (Table Caption) ''
+=== table casia scan ===
+=== special chars in NIST paras ===
+[462] 'r source, α = 0.01).' ords=[114, 32, 115, 111, 117, 114, 99, 101, 44, 32, 945, 32, 61, 32, 48, 46, 48, 49, 41, 46]
+[463] ' was 6.28 × 10⁻³ (S3), w' ords=[32, 119, 97, 115, 32, 54, 46, 50, 56, 32, 215, 32, 49, 48, 8315, 179, 32, 40, 83, 51, 41, 44, 32, 119]
+=== refs tail ===
+[772] [36] M. Dworkin, Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM) and GMAC, NIST Special Publication 800-38D, 2007. https://doi.org/10.6028/NIST.SP.800-38D.
+[773] [37] National Institute of Standards and Technology (NIST), Module-Lattice-Based Key-Encapsulation Mechanism Standard, FIPS 203, August 2024. https://doi.org/10.6028/NIST.FIPS.203.
+[774] [38] A. Rukhin, J. Soto, J. Nechvatal, M. Smid, E. Barker, S. Leigh, M. Levenson, M. Vangel, D. Banks, A. Heckert, J. Dray, and S. Vo, A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptograp

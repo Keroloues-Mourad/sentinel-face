@@ -1,0 +1,7 @@
+paras 776 tables 25 shapes 59
+tables: I,II,III,IV,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIV,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII,XXIII,XXIV,XXV
+figs 1-45 count 45 unique 45
+avg caption: Table XVI. Average recognition performance across the three evaluated datasets (mean of the per-dataset values
+fig7: Fig. 7. Embedding geometry under shared-key and per-user transformations.
+table XV ref: ['In Table XV, the AUC, EER, and FRR are compared over the thr']
+bad paras: []

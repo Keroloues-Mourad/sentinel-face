@@ -1,0 +1,60 @@
+ 0 disp= 4.52x 3.01in px=736x491 effDPI=   163 part=/word/media/image2.png
+ 1 disp= 6.67x 3.34in px=1087x544 effDPI=   163 part=/word/media/image3.png
+ 2 disp= 6.90x 3.69in px=1275x682 effDPI=   185 part=/word/media/image4.png
+ 3 disp= 6.78x 7.18in px=585x646 effDPI=    86 part=/word/media/image5.png
+ 4 disp= 6.92x 4.29in px=733x472 effDPI=   106 part=/word/media/image6.png
+ 5 disp= 6.92x 4.30in px=751x484 effDPI=   109 part=/word/media/image7.png
+ 6 disp= 6.98x 5.97in px=680x602 effDPI=    97 part=/word/media/image8.png
+ 7 disp= 6.90x 5.48in px=694x569 effDPI=   101 part=/word/media/image9.png
+ 8 disp= 6.98x 4.32in px=640x412 effDPI=    92 part=/word/media/image10.png
+ 9 disp= 6.93x 4.32in px=712x458 effDPI=   103 part=/word/media/image11.png
+10 disp= 6.89x 5.66in px=631x558 effDPI=    92 part=/word/media/image12.png
+11 disp= 6.69x 3.23in px=712x357 effDPI=   107 part=/word/media/image13.png
+12 disp= 6.56x 4.43in px=693x485 effDPI=   106 part=/word/media/image14.png
+13 disp= 6.47x 4.60in px=717x524 effDPI=   111 part=/word/media/image15.png
+14 disp= 6.09x 4.61in px=752x598 effDPI=   123 part=/word/media/image16.png
+15 disp= 6.92x 4.32in px=775x499 effDPI=   112 part=/word/media/image17.png
+16 disp= 6.92x 4.30in px=771x496 effDPI=   111 part=/word/media/image18.png
+17 disp= 6.89x 4.30in px=823x530 effDPI=   120 part=/word/media/image19.png
+18 disp= 6.52x 3.58in px=1969x975 effDPI=   302 part=/word/media/image20.png
+19 disp= 6.53x 3.83in px=1969x1083 effDPI=   301 part=/word/media/image21.png
+20 disp= 6.96x 2.06in px=1366x377 effDPI=   196 part=/word/media/image22.png
+21 disp= 7.13x 2.22in px=1366x425 effDPI=   192 part=/word/media/image23.png
+22 disp= 6.21x 3.80in px=1117x684 effDPI=   180 part=/word/media/image24.png
+23 disp= 6.76x 2.92in px=939x465 effDPI=   139 part=/word/media/image25.png
+24 disp= 6.69x 1.93in px=941x232 effDPI=   141 part=/word/media/image26.png
+25 disp= 6.96x 2.25in px=1360x439 effDPI=   195 part=/word/media/image27.png
+26 disp= 7.35x 1.79in px=1366x333 effDPI=   186 part=/word/media/image28.png
+27 disp= 6.96x 3.78in px=1245x677 effDPI=   179 part=/word/media/image29.png
+28 disp= 6.96x 1.69in px=1364x332 effDPI=   196 part=/word/media/image30.png
+29 disp= 6.96x 3.42in px=1366x672 effDPI=   196 part=/word/media/image31.png
+30 disp= 6.96x 1.88in px=1365x369 effDPI=   196 part=/word/media/image32.png
+31 disp= 6.54x 4.05in px=1247x685 effDPI=   191 part=/word/media/image33.png
+32 disp= 6.96x 1.88in px=1366x421 effDPI=   196 part=/word/media/image34.png
+33 disp= 6.68x 3.65in px=1125x683 effDPI=   168 part=/word/media/image35.png
+34 disp= 6.59x 1.76in px=1365x442 effDPI=   207 part=/word/media/image36.png
+35 disp= 6.99x 3.46in px=936x685 effDPI=   134 part=/word/media/image37.png
+36 disp= 6.88x 1.64in px=1366x327 effDPI=   199 part=/word/media/image38.png
+37 disp= 6.96x 2.33in px=1366x368 effDPI=   196 part=/word/media/image39.png
+38 disp= 6.96x 3.83in px=1245x685 effDPI=   179 part=/word/media/image40.png
+39 disp= 6.96x 1.84in px=1366x361 effDPI=   196 part=/word/media/image41.png
+40 disp= 6.47x 3.38in px=1361x671 effDPI=   210 part=/word/media/image42.png
+41 disp= 6.38x 2.31in px=1363x370 effDPI=   214 part=/word/media/image43.png
+42 disp= 6.72x 3.45in px=1243x685 effDPI=   185 part=/word/media/image44.png
+43 disp= 6.59x 3.71in px=1125x687 effDPI=   171 part=/word/media/image45.png
+44 disp= 6.96x 1.67in px=1364x328 effDPI=   196 part=/word/media/image46.png
+45 disp= 6.24x 4.49in px=944x679 effDPI=   151 part=/word/media/image47.png
+46 disp= 6.53x 2.03in px=1366x424 effDPI=   209 part=/word/media/image48.png
+47 disp= 6.19x 3.38in px=1246x682 effDPI=   201 part=/word/media/image49.png
+48 disp= 6.96x 1.83in px=1366x359 effDPI=   196 part=/word/media/image50.png
+49 disp= 6.96x 2.90in px=1365x674 effDPI=   196 part=/word/media/image51.png
+50 disp= 6.96x 1.80in px=1366x353 effDPI=   196 part=/word/media/image59.png
+51 disp= 6.96x 1.88in px=1366x369 effDPI=   196 part=/word/media/image61.png
+52 disp= 6.86x 1.85in px=1366x369 effDPI=   199 part=/word/media/image62.png
+53 disp= 6.73x 2.67in px=1366x447 effDPI=   203 part=/word/media/image63.png
+54 disp= 6.96x 1.87in px=1366x368 effDPI=   196 part=/word/media/image65.png
+55 disp= 6.96x 3.64in px=1247x686 effDPI=   179 part=/word/media/image66.png
+56 disp= 6.53x 1.80in px=1437x395 effDPI=   220 part=/word/media/image67.png
+57 disp= 6.68x 2.47in px=942x688 effDPI=   141 part=/word/media/image68.png
+58 disp= 6.40x 2.65in px=2100x868 effDPI=   328 part=/word/media/image71.png
+unique images 59

@@ -1,0 +1,8 @@
+paras 773 tables 25 shapes 55
+casia/webface hits: {}
+figure captions 45 seq_ok=True nums [1, 2, 3]..[43, 44, 45] dup=[]
+table caption paras 20
+drawing refs 55
+image rels 55 used 55 unused []
+aspect mismatches 7 [('/word/media/image20.png', 2.019, 1.82), ('/word/media/image21.png', 1.818, 1.707), ('/word/media/image25.png', 2.019, 2.312), ('/word/media/image26.png', 4.056, 3.468), ('/word/media/image63.png', 3.056, 2.519)]
+empty paras with drawing 46

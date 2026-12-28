@@ -1,0 +1,110 @@
+=== word/media/image5.png 585x646 OCR lines 28 ===
+  y 421-432 x 460-496 : 0.901
+  y 428-443 x 399-497 protected (token): 0.981
+  y 447-463 x 392-501 IMPOSTOR (ingl vs other ID)
+  y 456-470 x 399-549 E98'0+ Uaq01-uUPO 1 LP'0- NEJ:T OI SA
+  y 466-479 x 400-546 vs ID 2: rav B.034 I own-token +8.059
+  y 565-579 x 107-191 ID 3: Alan_Ball(img 1)
+  y 565-579 x 267-351 ID 3: Alan_Ball(img 2)
+  y 624-640 x 6-424 Figure 16. Genuine and impostor examples from the LFW dataset (ArcFace-R50 cosine similari
+  FIGLINE: [(624, 640, 6, 424, 'Figure 16. Genuine and impostor examples from the LFW dataset (ArcFace-R50 cosine similarity).', 0.98)]
+=== word/media/image6.png 733x472 OCR lines 60 ===
+  y 374-381 x 144-153 64
+  y 394-400 x 144-151 B.2
+  y 405-412 x 255-269 0.04
+  y 406-416 x 226-239 9.62
+  y 407-414 x 197-211 0.82
+  y 414-419 x 144-151 6:9
+  y 437-444 x 69-105 tap 33de372cst
+  y 457-468 x 5-197 Figure 17. Processing pipeline for sample (a).
+  FIGLINE: [(457, 468, 5, 197, 'Figure 17. Processing pipeline for sample (a).', 0.99)]
+=== word/media/image7.png 751x484 OCR lines 54 ===
+  y 367-377 x 618-707 READ: AE5-256-G01, 96-bLt sonce
+  y 385-389 x 149-155 24
+  y 424-429 x 147-155 00
+  y 440-445 x 204-215 010
+  y 440-445 x 233-245 0.10
+  y 448-455 x 68-106  tsg f:3942937
+  y 454-462 x 165-194 semetobenl
+  y 469-480 x 5-201 Figure 19. Processing pipeline for sample (c).
+  FIGLINE: [(469, 480, 5, 201, 'Figure 19. Processing pipeline for sample (c).', 0.98)]
+=== word/media/image8.png 680x602 OCR lines 28 ===
+  y 391-402 x 539-576 : 0.879
+  y 391-403 x 465-520 unprotected
+  y 398-413 x 464-577 protected (token):0.879
+  y 416-430 x 456-581 IMPOSToR (ing1 vs other ID)
+  y 424-439 x 464-638 vs ID 1: raw -0.099 1oun-token +0.039
+  y 434-447 x 465-634 vs I0 2: raw 8,697 1 own-token +8.878
+  y 527-541 x 119-229 ID 3: John Legend (img 1)
+  y 527-541 x 304-413 ID 3: John Legend (img 2)
+  FIGLINE: []
+=== word/media/image9.png 694x569 OCR lines 55 ===
+  y 430-445 x 429-510 8 8 (Ld no) g]
+  y 431-444 x 571-654 D: R5-256-G0T, -bt nmo
+  y 448-458 x 159-173 0.38
+  y 476-481 x 138-144 Z
+  y 486-495 x 242-254 0.06
+  y 492-500 x 187-199 1.11
+  y 492-500 x 215-226 0.01
+  y 550-564 x 3-187 Figure 23. Processing pipeline for sample (a).
+  FIGLINE: [(550, 564, 3, 187, 'Figure 23. Processing pipeline for sample (a).', 0.99)]
+=== word/media/image10.png 640x412 OCR lines 53 ===
+  y 309-316 x 267-329  ola tmgtate uatiskal/eg
+  y 312-321 x 397-467 Tetal (crets per't): 90.52 ms
+  y 312-321 x 527-602 Aib: 85-256-03, 96-Lt nese
+  y 312-323 x 272-334 ner me mrstie meells
+  y 367-374 x 172-184 -8.00
+  y 367-374 x 197-209 0.62
+  y 368-375 x 223-235 -0.04
+  y 399-409 x 4-172 Figure 25. Processing pipeline for sample (c).
+  FIGLINE: [(399, 409, 4, 172, 'Figure 25. Processing pipeline for sample (c).', 0.98)]
+=== word/media/image11.png 712x458 OCR lines 49 ===
+  y 348-358 x 303-371 eiu stptas  RU
+  y 363-370 x 140-149 8.4
+  y 382-388 x 141-147 1.1
+  y 387-396 x 218-234 0.10
+  y 388-395 x 191-205 0.33
+  y 401-407 x 140-147 8.0
+  y 409-418 x 246-262 0.04
+  y 443-454 x 4-192 Figure 24, Processing pipeline for sample (b).
+  FIGLINE: [(443, 454, 4, 192, 'Figure 24, Processing pipeline for sample (b).', 0.97)]
+=== word/media/image12.png 631x558 OCR lines 28 ===
+  y 363-374 x 432-482 unprotected
+  y 369-383 x 431-535 protected (token): 0.473
+  y 385-399 x 422-539 IHPOSTOR (ing1 vs other ID)
+  y 393-407 x 431-592 vs I0 1: raw -0.038 1own-token -6.036
+  y 403-415 x 432-589 vs I0 2: rav 0.089 I own-token -8.854
+  y 487-500 x 278-388 ID 3: margot robbie (img 2)
+  y 487-501 x 106-215 ID 3: margot robbie (img 1)
+  y 538-553 x 5-458 Figure 28. Genuine and impostor examples from the PINs dataset (ArcFace-R50 cosine similar
+  FIGLINE: [(538, 553, 5, 458, 'Figure 28. Genuine and impostor examples from the PINs dataset (ArcFace-R50 cosine similarity).', 0.99)]
+=== word/media/image13.png 712x357 OCR lines 47 ===
+  y 265-269 x 588-597 F:
+  y 268-273 x 600-628 AL-K3P-7
+  y 271-278 x 587-669 RDR0: A69-256-50K, 16-3it 8080e
+  y 272-278 x 314-370 e' swLTis nareaity
+  y 274-281 x 163-176 0.47
+  y 298-304 x 193-203 .35
+  y 298-304 x 221-232 0.15
+  y 346-354 x 5-191 Figure 3l, Processing pipeline for sample (c).
+  FIGLINE: [(346, 354, 5, 191, 'Figure 3l, Processing pipeline for sample (c).', 0.98)]
+=== word/media/image14.png 693x485 OCR lines 63 ===
+  y 385-391 x 136-144 E4
+  y 405-411 x 136-144 .2
+  y 419-426 x 187-198 0.01
+  y 419-426 x 213-226 0.09
+  y 440-447 x 242-254 0.10
+  y 449-456 x 66-99 tg 381t6304
+  y 450-455 x 48-66 9541rl4,
+  y 469-480 x 5-186 Flgure 30, Processing pipeline for sample (b).
+  FIGLINE: []
+=== word/media/image15.png 717x524 OCR lines 57 ===
+  y 397-408 x 590-675 READ: AE5-256-G00, 96-b(t ne9ce
+  y 399-409 x 306-374  S B 
+  y 416-422 x 141-149 8.4
+  y 437-444 x 142-149 L2
+  y 453-461 x 221-233 9.00
+  y 454-461 x 193-205 0.00
+  y 466-476 x 249-265 0.00
+  y 508-520 x 4-194 Figure 29. Processing pipeline for sample (a).
+  FIGLINE: [(508, 520, 4, 194, 'Figure 29. Processing pipeline for sample (a).', 0.98)]

@@ -1,0 +1,31 @@
+[411] Results by Dataset
+
+[412] Labeled Faces in the Wild (LFW). LFW is a popular standard benchmark used in the area of unconstrained face verification, and was proposed by Huang et al. It comprises a total of 13,233 images of 5,749 identities (with the size of each image being 250 × 250 pixels) in which only 1,680 identities have two or more images, each of these images being captured under natural conditions (i.e., with natural variation in pose, illumination, expression, occlusion, and background). According to the official protocol, LFW has a set of 6,000 image pairs (3,000 authentic and 3,000 forged).
+
+[413] .
+
+[414] 
+
+[415] 
+
+[416] 
+
+[417] 
+
+[418] 2. Celebrity Dataset. The celebrity dataset (ares1123/celebrity dataset, Hugging Face) contains 18,184 cropped celebrity photographs of resolution 256 × 256 pixels and 997 official identity labels with an average of 18 images per identity label. It contains one train split with no official verification process, and the real and fake image pairs were created from the identity label annotations.
+
+[419] 
+
+[420] 3. Face Recognition Based on PINs. The PINs dataset (Kaggle) consists of 17,534 celebrity images gathered from Pinterest covering 105 identities with approximately 167 images per identity in average. This number of images per individual allows the dataset to become a suitable example for generation of authentic pairs under various changes, including head pose, expression, makeup, hair style, and lighting. There is no official list of pairs.
+
+[421] 
+
+[422] 
+
+[423] 
+
+[424] The above qualitative examples highlight the behavior of the proposed framework on each of the three datasets. For each of them, an orthogonal projection maintains the similarity of true samples while an imposter using their own token yields very small similarity score. In addition, the protected template has no relation to the original embedding, which is also confirmed when generating a new template using different salt and version, producing completely unlinkable data.
+
+[425] 
+
+[426] Overall Performance Comparison

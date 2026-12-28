@@ -1,0 +1,19 @@
+[408] shapes=0 style=Table Caption | Table XV. Recognition Performance under Different Protection Scenarios
+[409] shapes=0 style=PARA_Indent | The findings suggest that the proposed framework has high AUC values on the LFW, Celebrity
+[410] shapes=0 style=PARA_Indent | The framework also yields EERs of 0.101%, 0.234%, and 0.043% in the protected own-token sc
+[411] shapes=0 style=Heading 2 | Results by Dataset
+[412] shapes=0 style=PARA_Indent | Labeled Faces in the Wild (LFW). LFW is a popular standard benchmark used in the area of u
+[413] shapes=1 style=PARA_Indent | 
+[414] shapes=1 style=PARA_Indent | 
+[415] shapes=0 style=PARA_Indent | 
+[416] shapes=1 style=Normal | 
+[417] shapes=0 style=Normal | 2. Celebrity Dataset. The celebrity dataset (ares1123/celebrity dataset, Hugging Face) con
+[418] shapes=4 style=Normal | 
+[419] shapes=4 style=Normal | 3. Face Recognition Based on PINs. The PINs dataset (Kaggle) consists of 17,534 celebrity 
+[420] shapes=0 style=Normal | 
+[421] shapes=0 style=Normal | The above qualitative examples highlight the behavior of the proposed framework on each of
+[422] shapes=1 style=PARA_Indent | 
+[423] shapes=0 style=Heading 2 | Overall Performance Comparison
+[424] shapes=0 style=H2_First | The following provides an overview of the performance of the three authentication cases by
+[425] shapes=0 style=Table Caption | Table XVI. Average recognition performance across the three evaluated datasets (mean of th
+[426] shapes=0 style=H2_First | The Protected Own-Token scenario attained the highest AUC and the lowest EER across the th

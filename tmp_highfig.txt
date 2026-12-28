@@ -1,0 +1,12 @@
+[682] n=40 :: Fig. 40. Synthetic verification scores and identification performance.
+[686] n=41 :: Fig. 41. ROC, DET, and precision–recall performance.
+[692] n=42 :: Fig. 42. Identity-wise, genuine score variation.
+[695] n=43 :: Fig. 43. Unlinkability and known-pair attack resistance.
+[700] n=44 :: Fig. 44. Overlaid genuine and impostor score distributions.
+[704] n=45 :: Fig. 45. Correlation-score distributions and tail behavior.
+[708] n=46 :: Fig. 46. Box, violin, and mean–standard deviation score summaries.
+[714] n=47 :: Fig. 47. Genuine–impostor score correlation and separability.
+[717] n=48 :: Fig. 48. Confusion matrices at a low false acceptance rate.
+[722] n=49 :: Fig. 49. Cancellable-template and encrypted ciphertext diagnostics.
+[727] n=50 :: Fig. 50. Original and protected embedding structure.
+[730] n=51 :: Fig. 51. Decision thresholds and operating characteristics.

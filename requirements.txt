@@ -1,0 +1,19 @@
+# Sentinel Face - project requirements (Python 3.11 recommended). onnxruntime is chosen by the setup script (CPU or GPU).
+numpy>=1.26,<2.3
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+pillow>=10
+requests>=2.31
+tabulate>=0.9
+datasets>=2.19
+kagglehub>=0.3
+opencv-python>=4.9
+cryptography>=42
+pqcrypto>=0.3.4
+insightface>=0.7.3
+jupyterlab>=4.1
+ipykernel>=6.29
+ipywidgets>=8.1

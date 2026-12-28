@@ -1,0 +1,59 @@
+ 0 disp= 4.52x 3.01in native=0x0 dpi=0 effDPI=0
+ 1 disp= 6.67x 3.34in native=0x0 dpi=0 effDPI=0
+ 2 disp= 6.90x 3.69in native=0x0 dpi=0 effDPI=0
+ 3 disp= 6.78x 7.18in native=0x0 dpi=0 effDPI=0
+ 4 disp= 6.92x 4.29in native=0x0 dpi=0 effDPI=0
+ 5 disp= 6.92x 4.30in native=0x0 dpi=0 effDPI=0
+ 6 disp= 6.98x 5.97in native=0x0 dpi=0 effDPI=0
+ 7 disp= 6.90x 5.48in native=0x0 dpi=0 effDPI=0
+ 8 disp= 6.98x 4.32in native=0x0 dpi=0 effDPI=0
+ 9 disp= 6.93x 4.32in native=0x0 dpi=0 effDPI=0
+10 disp= 6.89x 5.66in native=0x0 dpi=0 effDPI=0
+11 disp= 6.69x 3.23in native=0x0 dpi=0 effDPI=0
+12 disp= 6.56x 4.43in native=0x0 dpi=0 effDPI=0
+13 disp= 6.47x 4.60in native=0x0 dpi=0 effDPI=0
+14 disp= 6.09x 4.61in native=0x0 dpi=0 effDPI=0
+15 disp= 6.92x 4.32in native=0x0 dpi=0 effDPI=0
+16 disp= 6.92x 4.30in native=0x0 dpi=0 effDPI=0
+17 disp= 6.89x 4.30in native=0x0 dpi=0 effDPI=0
+18 disp= 6.52x 3.58in native=0x0 dpi=0 effDPI=0
+19 disp= 6.53x 3.83in native=0x0 dpi=0 effDPI=0
+20 disp= 6.96x 2.06in native=0x0 dpi=0 effDPI=0
+21 disp= 7.13x 2.22in native=0x0 dpi=0 effDPI=0
+22 disp= 6.21x 3.80in native=0x0 dpi=0 effDPI=0
+23 disp= 6.76x 2.92in native=0x0 dpi=0 effDPI=0
+24 disp= 6.69x 1.93in native=0x0 dpi=0 effDPI=0
+25 disp= 6.96x 2.25in native=0x0 dpi=0 effDPI=0
+26 disp= 7.35x 1.79in native=0x0 dpi=0 effDPI=0
+27 disp= 6.96x 3.78in native=0x0 dpi=0 effDPI=0
+28 disp= 6.96x 1.69in native=0x0 dpi=0 effDPI=0
+29 disp= 6.96x 3.42in native=0x0 dpi=0 effDPI=0
+30 disp= 6.96x 1.88in native=0x0 dpi=0 effDPI=0
+31 disp= 6.54x 4.05in native=0x0 dpi=0 effDPI=0
+32 disp= 6.96x 1.88in native=0x0 dpi=0 effDPI=0
+33 disp= 6.68x 3.65in native=0x0 dpi=0 effDPI=0
+34 disp= 6.59x 1.76in native=0x0 dpi=0 effDPI=0
+35 disp= 6.99x 3.46in native=0x0 dpi=0 effDPI=0
+36 disp= 6.88x 1.64in native=0x0 dpi=0 effDPI=0
+37 disp= 6.96x 2.33in native=0x0 dpi=0 effDPI=0
+38 disp= 6.96x 3.83in native=0x0 dpi=0 effDPI=0
+39 disp= 6.96x 1.84in native=0x0 dpi=0 effDPI=0
+40 disp= 6.47x 3.38in native=0x0 dpi=0 effDPI=0
+41 disp= 6.38x 2.31in native=0x0 dpi=0 effDPI=0
+42 disp= 6.72x 3.45in native=0x0 dpi=0 effDPI=0
+43 disp= 6.59x 3.71in native=0x0 dpi=0 effDPI=0
+44 disp= 6.96x 1.67in native=0x0 dpi=0 effDPI=0
+45 disp= 6.24x 4.49in native=0x0 dpi=0 effDPI=0
+46 disp= 6.53x 2.03in native=0x0 dpi=0 effDPI=0
+47 disp= 6.19x 3.38in native=0x0 dpi=0 effDPI=0
+48 disp= 6.96x 1.83in native=0x0 dpi=0 effDPI=0
+49 disp= 6.96x 2.90in native=0x0 dpi=0 effDPI=0
+50 disp= 6.96x 1.80in native=0x0 dpi=0 effDPI=0
+51 disp= 6.96x 1.88in native=0x0 dpi=0 effDPI=0
+52 disp= 6.86x 1.85in native=0x0 dpi=0 effDPI=0
+53 disp= 6.73x 2.67in native=0x0 dpi=0 effDPI=0
+54 disp= 6.96x 1.87in native=0x0 dpi=0 effDPI=0
+55 disp= 6.96x 3.64in native=0x0 dpi=0 effDPI=0
+56 disp= 6.53x 1.80in native=0x0 dpi=0 effDPI=0
+57 disp= 6.68x 2.47in native=0x0 dpi=0 effDPI=0
+58 disp= 6.40x 2.65in native=0x0 dpi=0 effDPI=0

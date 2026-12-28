@@ -1,0 +1,13 @@
+dataset,scenario,AUC,FAR %,FRR %,EER %,linkage AUC
+lfw,unprotected,0.99969,0.112,0.137,0.127,
+lfw,protected_stolen_token,0.99969,0.112,0.137,0.127,
+lfw,protected_own_token,0.99975,0.112,0.087,0.101,
+celebrity,unprotected,0.99822,0.073,0.292,0.199,
+celebrity,protected_stolen_token,0.99822,0.073,0.292,0.25,
+celebrity,protected_own_token,0.9982,0.083,0.268,0.234,
+pins,unprotected,0.99937,0.099,0.34,0.267,
+pins,protected_stolen_token,0.99937,0.099,0.34,0.267,
+pins,protected_own_token,0.99938,0.106,0.075,0.043,
+casia,unprotected,0.95774,0.009,11.917,8.145,
+casia,protected_stolen_token,0.95774,0.009,11.917,8.145,
+casia,protected_own_token,0.96048,0.006,9.606,7.318,

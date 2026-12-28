@@ -1,0 +1,2 @@
+[31] 'Table 1. List of abbreviations.'
+[37] 'Table 2. Comparison of Existing Cancellable Biometric Template Protection Approaches'

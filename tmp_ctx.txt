@@ -1,0 +1,27 @@
+[405] shapes=0 style=PARA_Indent | - The unprotected baseline case where we evaluate the original normalized face embeddings directly, without applying the cancellable transformation to it;
+[406] shapes=0 style=PARA_Indent | - The protected stolen-token case where we perform verification by using the legitimate user’s credentials. This scenario corresponds to a case in which an attacker has access to the victim’s key and 
+[407] shapes=0 style=Table Caption | Table XV summarizes the main recognition results obtained from the three datasets.
+[408] shapes=0 style=Table Caption | Table XV. Recognition Performance under Different Protection Scenarios
+[409] shapes=0 style=PARA_Indent | The findings suggest that the proposed framework has high AUC values on the LFW, Celebrity, and PINs datasets. The AUC for the datasets is consistently above 0.998. AUC measures the discriminability b
+[410] shapes=0 style=PARA_Indent | The framework also yields EERs of 0.101%, 0.234%, and 0.043% in the protected own-token scenario for the LFW, Celebrity, and PINs datasets, respectively. The EER is lowest on PINs, while LFW and Celeb
+[411] shapes=0 style=Heading 2 | Results by Dataset
+[412] shapes=0 style=PARA_Indent | Labeled Faces in the Wild (LFW). LFW is a popular standard benchmark used in the area of unconstrained face verification, and was proposed by Huang et al. It comprises a total of 13,233 images of 5,74
+[413] shapes=0 style=PARA_Indent | .
+[414] shapes=1 style=PARA_Indent | 
+[415] shapes=1 style=PARA_Indent | 
+[416] shapes=0 style=PARA_Indent | 
+[417] shapes=1 style=Normal | 
+[418] shapes=0 style=Normal | 2. Celebrity Dataset. The celebrity dataset (ares1123/celebrity dataset, Hugging Face) contains 18,184 cropped celebrity photographs of resolution 256 × 256 pixels and 997 official identity labels wit
+[419] shapes=3 style=Normal | 
+[420] shapes=5 style=Normal | 3. Face Recognition Based on PINs. The PINs dataset (Kaggle) consists of 17,534 celebrity images gathered from Pinterest covering 105 identities with approximately 167 images per identity in average. 
+[421] shapes=1 style=Normal | 
+[422] shapes=3 style=Normal | 
+[423] shapes=0 style=Normal | 
+[424] shapes=0 style=Normal | The above qualitative examples highlight the behavior of the proposed framework on each of the three datasets. For each of them, an orthogonal projection maintains the similarity of true samples while
+[425] shapes=1 style=PARA_Indent | 
+[426] shapes=0 style=Heading 2 | Overall Performance Comparison
+[427] shapes=0 style=H2_First | The following provides an overview of the performance of the three authentication cases by calculating the average values of AUC and EER metrics across the three analysed datasets. The average results
+[428] shapes=0 style=Table Caption | Table XVI. Average recognition performance across the three evaluated datasets (mean of the per-dataset values in Table XV).
+[429] shapes=0 style=H2_First | The Protected Own-Token scenario attained the highest AUC and the lowest EER across the three scenarios analysed, indicating that the usage of independent transformation keys may be beneficial for the
+[430] shapes=0 style=Heading 2 | Receiver Operating Characteristic (ROC) Curve and Error Rates Analysis
+[431] shapes=0 style=PARA_Indent | The Receiver Operating Characteristic (ROC) curve is utilized for assessing the capability of an authentication system to identify real and forged users at multiple decision thresholds. The ROC curve 

@@ -1,0 +1,49 @@
+[16] (PARA) '  Although deep learning-based face recognition and cancellable biometrics have been vastly improved, it is clear from the existing literature that important areas still need attention. First, the current state-of-the-art approaches to face authentication consider the problem of deep feature extract'
+[17] (H2_First) '2.The Novelty of the Proposed Framework'
+[18] (Normal) 'The innovation of the proposed Sentinel Face framework rests on its layered, multi-layered architecture that unites the domain of biometric recognition with cryptographic security and creates a new paradigm in identity verification systems. The main contributions from the study are summarized below:'
+[19] (Normal) '1.A unified secure face authentication framework called Sentinel Face: Sentinel Face proposes a framework where deep learning-based face detection and feature extraction methods are integrated with cancellable biometric protection strategies and cryptographic techniques to provide overall protection'
+[20] (Normal) '2.Dynamic key-dependent cancellable transformations: The framework uses a master key along with some salt generated dynamically to generate transformation parameters. As a result, no matrices for transformation need to be preserved permanently.'
+[21] (Normal) '3.Post-quantum-aware cryptographic template protection mechanisms: To provide security to the templates in the face verification system, ML-KEM-768 is used for post-quantum key encapsulation. The proposed approach uses HKDF-SHA256 and AES-256-GCM to secure derivation and encryption process of keys.'
+[22] (Normal) '4.Support for multi-modal authentication scenarios: Sentinel Face has different types of face verification scenarios, such as 1:1, 1: N and open-set scenarios.'
+[23] (Normal) '5.Evaluation through multiple facial datasets: The sentinel Face is evaluated using LFW, Celebrity, and PINs facial datasets to assess its recognition capabilities'
+[24] (Normal) '6.Statistical validation of the randomness sources: The cryptographic random streams used for key derivation and projection-matrix generation are evaluated with the complete NIST SP 800-22 battery, and all four sources pass all fifteen tests.'
+[25] (Normal) '3.Paper Organization'
+[26] (Fig Caption) 'The rest of this paper is arranged in the following way. In Section II, the related work related to face recognition, cancellable biometrics, and the protection of biometric templates will be discussed to clarify the theoretical background of the research work. In Section III, the detailed explanati'
+[27] (Normal) "In Section IV, all the details of the experiment are given, for example, the datasets (LFW, Celebrity, and PINs), the evaluation criteria including the FAR, FRR, EER, and ROC-AUC. Section V discusses the results and the discussion of the system's behavior under the unprotected, protected stolen-toke"
+[28] (Normal) 'Finally, Section VI summarizes the conclusions of the study.'
+[29] (Fig Caption) ''
+[30] (Fig Caption) 'Figure 2. Outline of the paper organization'
+[31] (PARA) 'A list of the main abbreviations used in this paper is provided in Table 1.'
+[32] (Table Caption) 'Table 1. List of abbreviations.'
+[33] (Normal) ''
+[34] (Normal) ''
+[35] (Heading 1) ''
+=== para 463 runs ===
+'All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test falling outside the NIST acceptance region. The smallest Bonferroni-adjusted uniformity p-value was 6.28 × 10⁻³ (S3), well above the 10⁻⁴ decision threshold, and the largest observed single-sequence shortfall remained within the proportion interval allowed by the NIST rule. Fig. 45 summarises the pass rates as a heat map.'
+run0 bold=None italic=None 'All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test falling outside the NIST acceptance region. The smallest Bonferroni-adjusted uniformity p-value was 6.28 × 10⁻³ (S3), well above the 10⁻⁴ decision threshold, and the largest observed single-sequence shortfall remained within the proportion interval allowed by the NIST rule. Fig. 45 summarises the pass rates as a heat map.'
+=== headings list ===
+[8] Heading 1: A.INTRODUCTION 
+[35] Heading 1: 
+[36] Heading 1: B. Related Work
+[40] Heading 1: The Proposed Sentinel Face Secure Face Enrollment Framework Using Key-Dependent Cancellable Biometri
+[45] Heading 1: Sentinel Face: Enrollment and Authentication Framework
+[293] Heading 1: Experimental Setup
+[295] Heading 2: Datasets Description
+[304] Heading 2: Implementation Details
+[313] Heading 2: Experimental Scenarios 
+[334] Heading 2: Detailed Dataset Description and Methodology
+[399] Heading 1: RESULTS AND COMPARISON TO OTHER APPROACHES
+[411] Heading 2: Results by Dataset
+[426] Heading 2: Overall Performance Comparison
+[430] Heading 2: Receiver Operating Characteristic (ROC) Curve and Error Rates Analysis
+[437] Heading 2: Analysis of the Protection Based on Cancellable Templates
+[443] Heading 2: Analysis of Effect of Projection Dimension and Type
+[452] Heading 2: Evaluation of Pseudo-Random Number Generator
+[459] Heading 2: Statistical Randomness Evaluation Using NIST SP 800-22
+[465] Heading 2: Evaluating a Reconstruction Attack Using a Template
+[474] Heading 2: Template Revocation Evaluation
+[479] Heading 2: Secure Storage and Related Cryptographic Components 
+[486] Heading 2: Unlinkability Evaluation
+[492] Heading 2: Comparison with Existing Methods 
+[727] Heading 1: CONCLUSION AND FUTURE WORK
+[733] Heading 1: REFERENCES

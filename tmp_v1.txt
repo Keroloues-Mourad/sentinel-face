@@ -1,0 +1,91 @@
+T0  <-- Table I. List of abbreviations.
+T1  <-- None
+T2  <-- TABLE III. COMPARISON OF THREE DATASETS
+T3  <-- TABLE IV. NOMINAL 70:30 IMAGE-LEVEL PARTITION
+T4  <-- TABLE V. ILLUSTRATIVE GENUINE-PAIR CALCULATION
+T5  <-- TABLE VI. RECOMMENDED VERIFICATION METRICS
+T6  <-- TABLE VII. DEMOGRAPHIC AND PAIR REPORTING STATUS
+T7  <-- TABLE VIII. LFW SPECIFICATIONS
+T8  <-- TABLE IX. LFW PAIR-RELATIONSHIP EXAMPLES
+T9  <-- TABLE X. PINS FACE RECOGNITION SPECIFICATIONS
+T10  <-- TABLE XI. ILLUSTRATIVE PINS VERIFICATION PAIRS
+T11  <-- TABLE XII. CELEBRITY DATASET SPECIFICATIONS
+T12  <-- TABLE XIII. ILLUSTRATIVE CELEBRITY PAIR EXAMPLES
+T13  <-- TABLE XIV. EXPERIMENTAL REPORTING CHECKLIST
+T14  <-- Table XV. Recognition Performance under Different Protection Scenarios
+T15  <-- None
+T16  <-- Table XVII. Ablation Results for Projection Dimension and Projection Type
+T17  <-- Table XVIII. Comparison of AES-CTR and PCG64
+T18  <-- Table XIX. NIST SP 800-22 pass rates for the four randomness sources (40 sequences × 1,000,000 bits per source, α = 0.01).
+T19  <-- Table XX. Face Reconstruction Attack Results Using SSIM
+T20  <-- Table XXI. Template Revocation and Vault Evaluation
+T21  <-- Table XXII. Cryptographic Components of the Proposed Secure Vault
+T22  <-- Table XXIII. Linkage Evaluation Status
+T23  <-- Table XXIV. Qualitative Comparison with Existing Biometric Template Protection Methods
+T24  <-- TABLE XXV. Biometric verification performance under the protected own-token scenario
+=== in-text table refs ===
+[31] Table I :: A list of the main abbreviations used in this paper is provided in Table I.
+[38] Table 2 :: Table 2. Comparison of Existing Cancellable Biometric Template Protection Approaches
+[407] Table XV :: Table XV summarizes the main recognition results obtained from the three datasets.
+[433] Table XV :: The ROC analysis results provide additional insight into the system performance based on the numerical values obtained f
+[446] Table XVII :: Table XVII presents the resulting EER values for the three datasets.
+[454] Table XVIII :: Table XVIII compares the AUC and EER values obtained using both configurations.
+[463] Table XIX :: Table XIX reports the per-test pass rates for the four sources. All four sources passed all fifteen tests: S1, S2, S3, a
+[468] Table XX :: Table XX summarizes the average values of SSIM for the raw embedding leakage scenario and the protected per-user-key sce
+[476] Table XXI :: Table XXI presents the results of the revocation experiment.
+[481] Table XXII :: Table XXII presents the roles of each of the cryptographic solutions used.
+[496] Table XXIV :: Table XXIV provides a qualitative comparison between the proposed framework and selected related approaches.
+[608] Table XV :: In Table XV, the AUC, EER, and FRR are compared over the three evaluation contexts. AUC does not change much, showing st
+=== all figure refs ===
+[10] Fig.1 :: Traditional authentication mechanisms primarily rely on passwords and Personal Identification Numbers (PINs) to verify u
+[13] Fig. 1 :: Fig. 1. Basic Face Recognition-Based Authentication Technique [2],[3].
+[30] Fig. 2 :: Fig. 2. Outline of the paper organization
+[41] Fig. 3 :: The enrollment stage is the initial phase of the proposed Sentinel Face framework. Its primary objective is to transform
+[43] Fig. 3 :: Fig. 3. Proposed Enrollment Template Generation and Secure Storage.
+[133] Figure 4 :: Figure 4. Proposed Template Authentication Generation and Secure Storage
+[463] Fig. 45 :: Table XIX reports the per-test pass rates for the four sources. All four sources passed all fifteen tests: S1, S2, S3, a
+[507] Fig. 5 :: Fig. 5. Score distributions across template-protection scenarios.
+[514] Fig. 6 :: Fig. 6. Verification confusion matrices at an impostor FAR target
+[526] Fig. 7 :: Fig. 7. Embedding geometry under shared-key and per-user transformations.
+[531] Fig. 7 :: As visualized in Fig. 7, we can gain more awareness about the behavior of facial embeddings from a geometric perspective
+[539] Fig. 8 :: Fig. 8. Genuine acceptance rate across false acceptance constraints.
+[546] Fig. 9 :: Fig. 9. Headline verification metrics across three protection scenarios.
+[552] Figs. 5 :: The additional insights into the performance of the Sentinel Face framework during verification are presented in Figs. 5
+[557] Fig. 10 :: Fig. 10. ROC, DET, and precision-recall evaluation of verification performance
+[562] Fig. 11 :: Fig. 11. Genuine and impostor cosine-score densities and overlap
+[567] Fig. 12 :: Fig. 12. Decision-threshold sensitivity and balanced-accuracy analysis.
+[572] Fig. 13 :: Fig. 13. Score distribution analysis across evaluation scenarios.
+[578] Fig. 14 :: Fig. 14. Correlation and score-separation analysis of protected templates.
+[584] Fig. 15 :: Fig. 15. Confusion matrices at FAR ≤ 0.001.
+[590] Fig. 16 :: Fig. 16. Embedding space before and after template protection.
+[594] Fig. 17 :: Fig. 17. GAR performance as a function of FAR.
+[600] Fig. 18 :: Fig. 18. Encrypted-template behavior after cancellable protection and AES-256-GCM encryption.
+[605] Fig. 19 :: Fig. 19. Headline verification metrics per scenario.
+[610] Fig. 20 :: Fig. 20. Identity-level analysis of mean genuine scores.
+[616] Fig. 21 :: Fig. 21. ROC-family evaluation curves.
+[620] Fig. 22 :: Fig. 22. Genuine and impostor score distributions.
+[624] Fig. 23 :: Fig. 23. Threshold analysis for FAR, FRR, EER, CDFs, and balanced accuracy.
+[629] Fig. 24 :: Fig. 24. Score distributions across protection scenarios.
+[634] Fig. 25 :: Fig. 25. Correlation and score-separation analysis.
+[639] Fig. 26 :: Fig. 26. Embedding spaces and cosine-similarity matrices.
+[644] Fig. 27 :: Fig. 27. Verification summary metrics across protection scenarios.
+[649] Fig. 28 :: Fig. 28. Cancellable-template and encrypted-storage diagnostics.
+[654] Fig. 29 :: Fig. 29. Confusion matrices at FAR ≤ 0.001.
+[658] Fig. 30 :: Fig. 30. ROC, DET and precision–recall evaluation.
+[663] Fig. 31 :: Fig. 31. Genuine and impostor cosine-score distributions.
+[668] Fig. 32 :: Fig. 32. Threshold sensitivity and operating-point analysis.
+[672] Fig. 33 :: Fig. 33. Synthetic verification scores and identification performance.
+[676] Fig. 34 :: Fig. 34. ROC, DET, and precision–recall performance.
+[682] Fig. 35 :: Fig. 35. Identity-wise, genuine score variation.
+[685] Fig. 36 :: Fig. 36. Unlinkability and known-pair attack resistance.
+[690] Fig. 37 :: Fig. 37. Overlaid genuine and impostor score distributions.
+[694] Fig. 38 :: Fig. 38. Correlation-score distributions and tail behavior.
+[698] Fig. 39 :: Fig. 39. Box, violin, and mean–standard deviation score summaries.
+[700] Fig. 39 :: Fig. 39 shows box plots that indicate authentic scores are around 0.41 while impostor scores are close to zero. In contr
+[701] Fig. 39 :: In the histogram in Fig. 39, we see that the authentic scores are much different from impostor scores, with a big gap. T
+[704] Fig. 40 :: Fig. 40. Genuine–impostor score correlation and separability.
+[707] Fig. 41 :: Fig. 41. Confusion matrices at a low false acceptance rate.
+[712] Fig. 42 :: Fig. 42. Cancellable-template and encrypted ciphertext diagnostics.
+[717] Fig. 43 :: Fig. 43. Original and protected embedding structure.
+[720] Fig. 44 :: Fig. 44. Decision thresholds and operating characteristics.
+[724] Fig. 45 :: Fig. 45. NIST SP 800-22 pass-rate heat map for the four randomness sources (S1–S4) across the fifteen tests.

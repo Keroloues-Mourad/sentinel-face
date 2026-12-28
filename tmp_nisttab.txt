@@ -1,0 +1,17 @@
+Test | S1 (%) | S2 (%) | S3 (%) | S4 (%)
+Frequency (Monobit) | 100.0 | 100.0 | 100.0 | 97.5
+Block Frequency | 97.5 | 100.0 | 100.0 | 100.0
+Runs | 95.0 | 100.0 | 100.0 | 100.0
+Longest Run of Ones | 100.0 | 100.0 | 100.0 | 100.0
+Binary Matrix Rank | 100.0 | 97.5 | 100.0 | 97.5
+Discrete Fourier Transform | 100.0 | 100.0 | 100.0 | 100.0
+Non-overlapping Template | 99.1 | 98.9 | 99.1 | 99.1
+Overlapping Template | 100.0 | 97.5 | 100.0 | 100.0
+Universal (Maurer) | 100.0 | 100.0 | 97.5 | 95.0
+Linear Complexity | 100.0 | 97.5 | 100.0 | 100.0
+Serial | 100.0 | 98.8 | 98.8 | 96.2
+Approximate Entropy | 100.0 | 100.0 | 100.0 | 100.0
+Cumulative Sums | 97.5 | 100.0 | 100.0 | 97.5
+Random Excursions | 99.0 | 99.6 | 99.1 | 99.5
+Random Excursions Variant | 99.3 | 98.9 | 99.4 | 98.9
+Overall result | 15/15 PASS | 15/15 PASS | 15/15 PASS | 15/15 PASS

@@ -1,0 +1,52 @@
+T0: 44x3 | Symbol | Abbreviation |  ; EER | Equal Error Rate | 
+T1: 15x6 | Ref. | Research / Approach | Year | Methodology | Biometric modality ; [15] | Benchmarking of Cancellable Biometrics for Deep Templates | 2026 | BioHashing, MLP-Hashing, Bloom Filters, IoM-URP, and IoM-GRP | Face, Voice, Iris, and Finger Vein
+T2: 8x5 | Feature | LFW | Pins | Celebrity ; Published images | 13,233 | 17,534 | 18,184
+T3: 5x4 | Dataset | Total | Training (70%) | Testing (30%) ; LFW | 13,233 | 9,263 | 3,970
+T4: 5x3 | Example identity | Images | Genuine pairs ; Identity A | 10 | 45
+T5: 7x3 | Metric | Definition | Purpose ; Accuracy | (TP + TN)/(TP + TN + FP + FN) | Overall correct pair decisions
+T6: 4x6 | Dataset | Male identities | Female identities | Male images | Female images ; LFW | Not verified | Not verified | Not verified | Not verified
+T7: 13x2 | Attribute | Published / documented value ; Images | 13,233
+T8: 3x4 | Image A | Image B | Identity Relationship | Target ; Person A / photograph 1 | Person A / photograph 2 | Same person | 1
+T9: 13x2 | Attribute | Published / documented value ; Source | Kaggle; here is burak/pins-face-recognition
+T10: 4x4 | Image A | Image B | Identity Relationship | Target ; Identity A / image 01 | Identity A / image 09 | Same identity | 1
+T11: 13x2 | Attribute | Published / documented value ; Repository | ares1123/celebrity dataset
+T12: 4x4 | Image A | Image B | Identity Relationship | Target ; Aaron Eckhart / photo 1 | Aaron Eckhart / photo 2 | Genuine (if verified) | 1
+T13: 9x2 | Reported element | Publication-ready treatment ; Image counts and identity counts | Use the source/release totals, then report measured post-cleaning totals separately
+T14: 10x6 | Dataset | Scenario | AUC | FAR (%) | FRR (%) ; LFW | Unprotected | 0.99969 | 0.112 | 0.137
+T15: 4x3 | Scenario | Average AUC | Average EER (%) ; Unprotected | 0.98876 | 2.18450
+T16: 31x5 | Dataset | Projection Type | Dimension | Stolen-Token EER (%) | Own-Token EER (%) ; LFW | Orthogonal | 512 | 0.1380 | 0.0979
+T17: 7x4 | Dataset | PRNG | AUC | EER (%) ; LFW | AES-CTR | 0.99969 | 0.127
+T18: 17x5 | Test | S1 (%) | S2 (%) | S3 (%) | S4 (%) ; Frequency (Monobit) | 100.0 | 100.0 | 100.0 | 97.5
+T19: 7x4 | Dataset | Representation | Ridge SSIM | Nearest-Neighbor SSIM ; LFW | Raw Embedding Leaked | 0.4594 | 0.3067
+T20: 4x7 | Dataset | Enrolled Identities | Genuine Accepted (%) | Impostor Accepted (%) | Threshold ; LFW | 40 | 100.0 | 2.5 | 0.1359
+T21: 5x3 | Component | Algorithm | Purpose ; Key Encapsulation | ML-KEM-768 | Establishes a shared secret through key encapsulation
+T22: 4x3 | Dataset | Linkage AUC | Evaluation Status ; LFW | NaN | No valid numerical result
+T23: 5x5 | Method | Biometric Representation | Protection Approach | Revocation | Main Focus ; Ali et al. (2024) | Deep-learning-based face features | Random projection and compressive sensing | Investigated | Cancellable face verification
+T24: 4x5 | Dataset | AUC | FAR (%) | FRR (%) | EER (%) ; LFW | 0.99975 | 0.112 | 0.087 | 0.101
+=== NIST TABLE (T19) ===
+Dataset | Representation | Ridge SSIM | Nearest-Neighbor SSIM
+LFW | Raw Embedding Leaked | 0.4594 | 0.3067
+LFW | Protected – Per-User Key | 0.4408 | 0.2743
+Celebrity | Raw Embedding Leaked | 0.4767 | 0.3321
+Celebrity | Protected – Per-User Key | 0.4622 | 0.2919
+PINs | Raw Embedding Leaked | 0.4060 | 0.2351
+PINs | Protected – Per-User Key | 0.4047 | 0.2236
+=== T2 ===
+Feature | LFW | Pins | Celebrity
+Published images | 13,233 | 17,534 | 18,184
+Published identities / labels | 5,749 | 105 | 997 labels
+Images per identity (mean) | 2.30 | 166.99 | 18.24
+Image resolution | 250 × 250 | Not fixed/verified | 256 × 256
+Main use | Verification | Classification/verification | Classification/verification
+Standard genuine/impostor pair list | Yes (6,000) | Not established | Not established
+Verified demographic totals | Unavailable | Unavailable | Unavailable
+=== paragraph reprs ===
+[5] Abstract "ABSTRACT This paper presents a secure and privacy-preserving face authentication framework that aims to safeguard sensitive biometric information while maintaining reliable face recognition performance. The proposed framework employs the SCRFD detector for accurate face localization and ArcFace-R50 for extracting discriminative facial representations in the form of 512-dimensional feature embeddings. To protect these representations, a cryptographically keyed random projection mechanism is introduced to generate cancellable biometric templates, enabling secure template renewal and revocation without retaining or reconstructing the original facial feature representation. Furthermore, the framework incorporates cryptographic protection mechanisms, including HKDF-SHA256 for secure key derivation and AES-256-GCM for authenticated encryption, thereby ensuring the confidentiality and integrity of stored and transmitted biometric data. The proposed system supports four fundamental operations: user enrollment, face verification, face identification, and biometric template revocation. Its performance and security-related behavior are experimentally evaluated using three benchmark datasets (LFW, Celebrity, and PINs) under three distinct evaluation scenarios: unprotected templates, protected templates under a stolen-token scenario, and protected templates under an own-token scenario. The experimental results demonstrate strong recognition performance across the three benchmark datasets, with AUC values ranging from 0.99820 to 0.99975. Notably, under the protected own-token scenario, the proposed framework achieves exceptionally low EER values of 0.101% on LFW, 0.234% on Celebrity, and 0.043% on PINs. Across all three datasets, the protected own-token scenario preserves low error rates, indicating that the protection mechanism does not materially degrade recognition performance. In addition, the statistical quality of the cryptographic randomness sources is validated with the complete NIST SP 800-22 test suite, and all sources pass all fifteen tests. Overall, the findings demonstrate the framework's effectiveness in balancing biometric recognition performance with cryptographic protection and cancellable-template functionality."
+[462] Table Caption 'Table XVIII. NIST SP 800-22 pass rates for the four randomness sources (40 sequences × 1,000,000 bits per source, α = 0.01).'
+[463] PARA_Indent 'All four sources passed all fifteen tests: S1, S2, S3, and S4 each achieved 15/15, with 28,702 p-values computed in total and no test falling outside the NIST acceptance region. The smallest Bonferroni-adjusted uniformity p-value was 6.28 × 10⁻³ (S3), well above the 10⁻⁴ decision threshold, and the largest observed single-sequence shortfall remained within the proportion interval allowed by the NIST rule. Fig. 45 summarises the pass rates as a heat map.'
+[610] Normal 'In Table XXIII, the AUC, EER, and FRR are compared over the three evaluation contexts. AUC does not change much, showing stable overall performance in terms of ranking score after having applied token protection. In the own-token case, the EER is slightly higher than for the other cases, but in the same case the FRR decreases for fixed FAR values. In other words, some kind of compromise is happening although the overall score remains acceptable. The presented table must be considered both as a ranking score and in terms of specific application operating point - a change in AUC can co-exist with a significant change in FRR for fixed FAR value. It is especially important when estimating the cost of token protection for usability purposes.'
+[735] Normal (Web) '[2] A. M. Ayoup, A. H. Hussein, and M. A. Attia, “Efficient selective image encryption,” Multimedia Tools and Applications, vol. 75, no. 24, pp. 17171–17186, 2016. https://doi.org/10.1007/s11042-015-2985-7'
+[747] Normal (Web) '[13] P. Chitrapu, M. K. Morampudi, H. K. Kalluri, P. S. Kalluri, and P. S. Sadanala, “Secure cancelable multimodal '
+[748] Normal (Web) 'biometrics using hashing-based random projection,” Scientific Reports, vol. 16, article 37595, 2026. https://doi.org/10.1038/s41598-026-65666-3'
+=== inline shapes ===
+count 59
