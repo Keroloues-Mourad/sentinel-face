@@ -157,11 +157,3 @@ ROC AUC summarizes performance across thresholds. The two error rates use a thre
 
 </details>
 
-## Privacy and limitations
-
-> [!WARNING]
-> The webcam demo has no liveness or presentation attack detection. Use it for research with consenting participants. Keep it separate from access-control decisions.
-
-- The demo keeps its test key in `cam_vault/master.key` beside the vault. Keep `cam_vault/`, `.vault_passphrase` and credentials private.
-- The notebook caches face embeddings and images in `sentinel_work_*/`. Review saved notebook outputs for identifiable images and private paths before publishing.
-- Camera conditions can change the error rates. Evaluate thresholds on representative local data. Check the dataset terms and the non-commercial research restrictions on the pretrained InsightFace weights before reuse.
